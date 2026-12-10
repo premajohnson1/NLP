@@ -1,0 +1,1793 @@
+Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+[10/13/26, 7:23:57 PM] - Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them. Tap to learn more.
+[10/13/26, 8:19:29 PM] You: <image omitted> completed upto this mam
+[10/13/26, 9:47:34 PM] Rubhini Mam: Uploaded mam?
+[10/13/26, 11:41:24 PM] You: yes mam
+[10/13/26, 11:50:22 PM] You: <image omitted> now which versions should i install mam? Python latest version is 3.15.0 then for other libraries?
+[10/14/26, 7:25:52 AM] Rubhini Mam: numpy==2.5.4 pandas==3.0.6 scikit-learn==1.9.1 matplotlib==3.11.2
+[10/14/26, 7:25:57 AM] Rubhini Mam: Kindly try this mam
+[10/14/26, 7:38:00 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 28 Days
+⏳ Remaining Days: 1068 Days
+📆 Remaining Duration Left: 35 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/14/26, 8:33:34 AM] You: Ok mam
+[10/14/26, 11:25:26 AM] You: mam
+[10/14/26, 11:25:51 AM] You: for python is 3.15 version okay?
+[10/14/26, 11:30:14 AM] Rubhini Mam: <voice message omitted>
+[10/14/26, 11:30:50 AM] You: ok mam
+[10/14/26, 10:54:08 PM] You: <image omitted> 🚀 *Python Virtual Environments Explained for Beginners | Python + Machine Learning*
+
+When I started learning Python and Machine Learning, I learned that managing Python packages and versions is just as important as writing code!
+
+As I continue learning, I’m improving my understanding of not only coding but also the development practices used in real-world projects.
+
+💡 One important lesson: keeping project dependencies separate helps prevent package conflicts and makes development easier to manage.
+
+💬 Have you ever faced a Python package version conflict? Share your experience in the comments!
+
+#Python #VirtualEnvironment #MachineLearning #PythonForBeginners #DataScience #Conda #LearningInPublic
+[10/14/26, 10:54:41 PM] You: shall i post this mam?
+[10/15/26, 9:47:22 AM] Rubhini Mam: Good morning🌞
+[10/15/26, 9:47:37 AM] Rubhini Mam: Yesbyou can post it mam
+[10/15/26, 9:48:07 AM] Rubhini Mam: <voice message omitted>
+[10/15/26, 11:10:57 AM] You: k mam
+[10/15/26, 11:11:12 AM] You: i have doubts mam, can you connect me in gmeet
+[10/15/26, 11:11:17 AM] Rubhini Mam: <voice message omitted>
+[10/15/26, 11:11:35 AM] Rubhini Mam: Okay I'll share the link
+[10/15/26, 11:12:36 AM] Rubhini Mam: https://meet.google.com/xww-ycet-yyy
+[10/15/26, 11:12:54 AM] You: 5mins mam
+[10/15/26, 1:06:27 PM] You: mam
+[10/15/26, 1:06:43 PM] You: available ah
+[10/15/26, 1:07:23 PM] Rubhini Mam: Yes mam
+[10/15/26, 1:07:37 PM] You: i have joined mam
+[10/15/26, 1:39:54 PM] Rubhini Mam: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:27:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[10/15/26, 1:46:35 PM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7516411441969631232/
+[10/15/26, 1:47:09 PM] You: https://www.linkedin.com/in/prema-j-575201126/recent-activity/all/
+[10/15/26, 2:23:18 PM] Rubhini Mam: Okay mam.. Noted
+[10/15/26, 5:07:11 PM] Rubhini Mam: 🎉 Congratulations, Prema! 🌟
+
+You’ve been selected as the *Top Performer of the Week!* 👏 Your consistent learning and active involvement in self-branding reflect your initiative and commitment to professional growth. Keep learning, growing, and inspiring others!
+[10/15/26, 5:25:06 PM] You: Thank you so much mam. I am very happy 😁😁😁😁😁
+[10/15/26, 5:26:15 PM] Rubhini Mam: Keep learning and shining🌟🌟
+[10/15/26, 5:42:24 PM] You: K mam
+[10/15/26, 5:43:28 PM] You: <image omitted> kindly check it mam
+[10/15/26, 5:44:02 PM] You: <image omitted>
+[10/15/26, 5:49:20 PM] Rubhini Mam: Let me check it mam
+[10/15/26, 7:02:09 PM] You: k mam
+[10/16/26, 9:42:25 AM] Rubhini Mam: <image omitted>
+[10/16/26, 9:43:32 AM] Rubhini Mam: <image omitted>
+[10/16/26, 9:44:00 AM] Rubhini Mam: <image omitted>
+[10/16/26, 9:44:39 AM] Rubhini Mam: <image omitted>
+[10/16/26, 9:45:27 AM] Rubhini Mam: <image omitted>
+[10/16/26, 9:46:54 AM] Rubhini Mam: <image omitted>
+[10/16/26, 4:49:44 PM] You: Good evening mam
+[10/16/26, 4:50:15 PM] You: <video omitted>
+[10/16/26, 4:50:31 PM] You: i have sent the assignment in video about ROC_AUC score; Mam told to do this in lecture video
+[10/16/26, 4:50:47 PM] You: just i tried mam
+[10/16/26, 4:51:47 PM] You: this is the first time i am doing like this; Kindly check it and share your feedback
+[10/16/26, 4:57:34 PM] Rubhini Mam: Yes... I'm watching on it
+[10/16/26, 5:00:52 PM] Rubhini Mam: Great🤗🤗🤗🤗
+[10/16/26, 5:01:18 PM] Rubhini Mam: Next time... Try in english
+[10/16/26, 5:23:28 PM] You: Ok mam
+[10/16/26, 5:23:33 PM] You: Thank you
+[10/16/26, 5:28:08 PM] Rubhini Mam: Confident level is 🫰🏻
+[10/16/26, 10:43:23 PM] You: <image omitted> is this okay for post mam?
+[10/16/26, 10:50:10 PM] You: 🚀 Understanding Artificial Intelligence (AI) | AI, Machine Learning & Data Science
+
+As I continue learning Python and Machine Learning, I’m exploring how AI uses mathematics, algorithms, and data to learn patterns, make predictions, and solve real-world problems. 🧠💻
+
+💡 Different data, different techniques — from Machine Learning and Deep Learning to NLP, Time Series Analysis, and Data Science.
+
+✨ Every concept I learn brings me one step closer to understanding how AI works in real-world applications!
+
+💬 Which AI domain are you currently learning?
+
+#ArtificialIntelligence #MachineLearning #DeepLearning #NLP #TimeSeriesAnalysis #DataScience #Python #LearningInPublic
+[10/16/26, 10:55:49 PM] You: <image omitted>
+[10/16/26, 10:56:37 PM] You: Python IDEs Explained for Beginners!
+
+Python is the language, Anaconda is a distribution, and Spyder and Jupyter are tools that help us write and run Python code. 💻
+
+From VS Code and PyCharm to Google Colab, each tool offers different ways to learn and build Python projects!
+
+💡 Different tools, same goal — keep learning and keep coding! 🚀
+
+💬 Which Python IDE do you use?
+
+#Python #PythonForBeginners #Anaconda #JupyterNotebook #Spyder #MachineLearning #DataScience #LearningInPublic
+[10/17/26, 7:30:40 AM] Rubhini Mam: Good morning! 
+This is okay mam👍🏻
+[10/17/26, 7:32:47 AM] Rubhini Mam: Good 💥💥
+[10/17/26, 10:18:36 AM] Rubhini Mam: <voice message omitted>
+[10/17/26, 10:50:51 AM] You: Ok mam
+[10/17/26, 12:16:18 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7517113476130103296/
+[10/17/26, 12:18:51 PM] Rubhini Mam: Noted mam...👍🏻
+[10/17/26, 12:19:37 PM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7517114299706859522/
+[10/17/26, 12:21:37 PM] Rubhini Mam: <voice message omitted>
+[10/17/26, 12:22:11 PM] You: ok mam
+[10/19/26, 4:08:36 PM] You: <image omitted>
+[10/19/26, 4:08:42 PM] You: 🚀 Problem Identification in AI | From Problem Understanding to Model Deployment
+
+When learning Artificial Intelligence and Machine Learning, one important step is understanding how to identify the problem and choose the right approach before building a model.
+
+In this infographic, I’ve explained the key stages of an AI/ML workflow:
+
+🔹 1. Domain Selection – Identify the area you want to work on.
+
+🔹 2. Choose the Learning Type – Understand supervised, unsupervised, and semi-supervised learning.
+
+🔹 3. Identify the ML Task – For supervised learning, determine whether your problem is a classification or regression task.
+
+🔹 4. Select the Algorithm – Explore classification and regression algorithms available in Scikit-learn.
+
+🔹 5. Model Development & Deployment – Prepare the data, train the model, evaluate its performance, save the best model, and deploy it for predictions.
+
+📌 In this post, my focus is on supervised learning algorithms, including classification and regression methods, with reference to the official Scikit-learn documentation.
+
+🔗 Official documentation: https://scikit-learn.org/stable/user_guide.html
+
+💡 Key takeaway: Before choosing an algorithm, understand the problem, the target variable, and the type of prediction you need.
+
+I’m continuing to learn Machine Learning step by step and sharing my learning journey to help other beginners too! 📚
+
+💬 Question: When solving a Machine Learning problem, what do you consider first — the dataset, the target variable, or the algorithm?
+
+Share your thoughts in the comments!
+
+#ArtificialIntelligence #MachineLearning #SupervisedLearning #Classification #Regression #ScikitLearn #Python #LearningInPublic
+[10/19/26, 4:09:09 PM] You: is this okay mam for next post?
+[10/19/26, 4:14:46 PM] Rubhini Mam: Okay mam... Done👏👏
+[10/19/26, 4:15:00 PM] Rubhini Mam: Share the link once posted
+[10/19/26, 4:35:57 PM] You: K mam
+[10/19/26, 4:36:41 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7517845682104426496/
+[10/19/26, 4:38:18 PM] Rubhini Mam: Let me check it mam
+[10/19/26, 4:38:53 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7517845682104426496?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB7_gekBfVwY8D6xfcjUKInYvrNovgDWXFc
+[10/20/26, 8:39:40 PM] You: <image omitted>
+[10/20/26, 8:39:43 PM] Rubhini Mam: Dear Learners,
+
+As we mentioned earlier, 
+Tuesday, 20th October 2026, will be a holiday for the ASM team on account of the Pooja festival. 
+
+Queries will be addressed promptly on the next working day.
+
+Wishing you all a Happy Pooja Festival! 
+
+Team Hope AI
+[10/20/26, 8:41:10 PM] You: 📊 *Understanding Regression Evaluation Metrics in Machine Learning!*
+
+When building a Regression Model, how do we evaluate its performance? 🤔
+
+Understanding evaluation metrics helps us determine how well our model fits the data and explains variations in the target variable.
+
+In this infographic, I’ve explained five important regression metrics in a simple, beginner-friendly way:
+
+🔹 *SSE (Sum of Squared Errors):* Measures the squared differences between actual and predicted values.
+
+🔹 *SST (Total Sum of Squares):* Measures the total variation in actual values around their mean.
+
+🔹 *SSR (Regression Sum of Squares):* Measures the variation in predicted values around the mean of actual values.
+
+🔹 *R² (R-squared):* Tells us the proportion of variation in the target variable explained by the model.
+
+🔹 *Adjusted R²:* Evaluates explained variation while accounting for the number of input features.
+
+💡 *Key takeaway:*
+R² and Adjusted R² are not the same as prediction accuracy. Adjusted R² is especially useful when comparing regression models with different numbers of features.
+
+As I continue learning Python and Machine Learning, I’m focusing on understanding concepts clearly and explaining them in a simple way. 🚀
+
+💬 Which regression evaluation metric would you like to learn more about?
+
+#MachineLearning #Python #Regression #DataScience #ScikitLearn #EvaluationMetrics #ValidatingParameters #SupervisedLearning #LearningInPublic
+[10/21/26, 5:09:00 AM] Rubhini Mam: Good🌟🌟
+Share the link after posting
+[10/21/26, 7:38:37 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 35 Days
+⏳ Remaining Days: 1061 Days
+📆 Remaining Duration Left: 35 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/21/26, 11:14:43 AM] Rubhini Mam: Hi! 👋
+
+How is your learning going today? Please share a quick update on what you’ve completed, what you’re currently working on. 
+
+Remember: “Small progress every day leads to big results.”
+
+Stay consistent, keep learning, and keep moving one step closer to your goal!
+[10/21/26, 11:48:52 AM] You: K mam
+[10/21/26, 1:51:43 PM] You: Done mam
+[10/21/26, 1:51:55 PM] You: Machine learning clustering mam
+[10/21/26, 2:17:48 PM] Rubhini Mam: Okay mam. Noted
+[10/21/26, 2:43:04 PM] Rubhini Mam: Email: premajohnson14@gmail.com
+Name: Prema J
+Mobile Number: 7338908882
+Current Module: Week-4.2-Machine-Learning-Clustering
+Last Studied: This week
+Last Date: Wed Oct 21 2026 00:00:00 GMT+0530 (India Standard Time)
+Feedback: Yes I can understand but it will take some time to understand the topic.
+Anything: I can understand the concepts, but it takes me some time to learn them. Ma’am’s explanations during the lectures are clear and motivate me to learn faster. My mentor, Rubhini Ma’am, is always available to clarify my doubts and encourages me to stay active on LinkedIn.
+Mentor Name: 7305067045(Mrs.Rubhini)
+Mentor Reply Time Taken: ✅ Immediately (Within 15 minutes)
+[10/21/26, 2:44:37 PM] Rubhini Mam: Glad to hear that the lectures and mentorship support are helping you!😊
+
+Keep learning consistently, practicing regularly, and staying active on LinkedIn to build your confidence and grow professionally.
+[10/21/26, 3:43:28 PM] You: Ok mam
+[10/21/26, 4:49:16 PM] You: mam
+[10/21/26, 4:50:22 PM] You: while posting this on LinkedIn hope ai group, its shows " this post is waiting for admin's approval" like that
+[10/21/26, 4:50:47 PM] You: why?
+[10/21/26, 4:52:53 PM] Rubhini Mam: Group name mam
+[10/21/26, 4:53:50 PM] You: <image omitted>
+[10/21/26, 4:57:58 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7518630936041713664/
+[10/21/26, 5:06:31 PM] Rubhini Mam: Okay mam.. Yes it's waiting for admin approval
+[10/21/26, 5:18:52 PM] You: why mam? in which cases will it go for approval?
+[10/21/26, 5:20:35 PM] You: You deleted this message
+[10/21/26, 5:20:56 PM] Rubhini Mam: Let me check it mam
+[10/21/26, 5:54:10 PM] You: k mam
+[10/22/26, 1:01:37 AM] You: <image omitted>
+[10/22/26, 1:05:58 AM] You: 📊 *Understanding Regression Algorithms in Machine Learning!* 🐍
+
+Regression is a Supervised Machine Learning technique used to predict continuous numerical values, such as house prices, salaries, and sales.
+
+In this post, I explored three types of regression:
+
+🔹 Simple Linear Regression
+
+🔹 Multiple Linear Regression
+
+🔹 Polynomial Regression
+
+🚀 As I continue learning Python and Machine Learning, I'm strengthening my understanding of these algorithms and their practical applications.
+
+💬 Have you implemented regression algorithms using Python and Scikit-learn? Share your experience in the comments!
+
+#MachineLearning #Python #Regression #DataScience #ScikitLearn #LearningInPublic
+[10/22/26, 1:14:30 AM] You: please check this mam
+[10/22/26, 9:51:58 AM] Rubhini Mam: Good one 🌟🌟
+Kindly share the link once done
+[10/22/26, 10:40:59 AM] You: K mam
+[10/22/26, 10:42:26 AM] Rubhini Mam: 👍🏻
+[10/22/26, 4:07:03 PM] Rubhini Mam: 🎉 Congratulations, Prema! 🌟
+
+You’ve been selected as the Top Performer of the Week! 👏 Your consistent learning reflects your dedication and commitment to continuous growth. Keep up the great work and continue progressing toward your goals!
+[10/22/26, 4:09:36 PM] You: Thank you very much mam🤗🤗🤗
+[10/22/26, 4:17:07 PM] Rubhini Mam: Keep shining💥💥
+[10/22/26, 5:08:08 PM] You: K mam
+[10/23/26, 12:52:36 PM] You: mam
+[10/23/26, 12:52:59 PM] You: have you checked this
+[10/23/26, 12:53:47 PM] You: if i have to change anything means i will correct in the next post before posting on group; that why asking mam
+[10/23/26, 12:53:57 PM] Rubhini Mam: <voice message omitted>
+[10/23/26, 12:54:51 PM] You: in which criteria it goes for approval automatically mam?
+[10/23/26, 12:54:59 PM] You: k mam
+[10/23/26, 12:56:19 PM] Rubhini Mam: <voice message omitted>
+[10/23/26, 1:23:32 PM] You: ok mam
+[10/23/26, 1:24:24 PM] Rubhini Mam: The caption has an external reference link
+[10/23/26, 1:24:59 PM] You: yes mam; i used scikit link
+[10/23/26, 1:31:18 PM] Rubhini Mam: Yes...i'll check and approve it hereafter... Management has given access to me
+[10/23/26, 1:39:15 PM] You: K mam
+[10/23/26, 7:47:46 PM] You: Thank you so much ma'am for selecting me😀😀😀😀
+[10/24/26, 7:55:31 AM] Rubhini Mam: Welcome✨✨
+Keep learning🤝
+[10/24/26, 10:41:50 AM] You: K mam
+[10/24/26, 10:34:29 PM] You: mam
+[10/24/26, 10:34:58 PM] You: confustion matrix for classification
+[10/24/26, 10:35:11 PM] You: R2 score for regression
+[10/24/26, 10:35:34 PM] You: evaluation metrics used for finding best model\
+[10/24/26, 10:35:47 PM] You: like that for clustering?
+[10/24/26, 10:36:42 PM] You: is anything there like which algorithm is best? kmeans or hierarchical ??
+[10/25/26, 3:03:17 AM] You: <image omitted>
+[10/25/26, 3:04:31 AM] You: Clustering assignments mam.please check it
+[10/25/26, 3:04:54 AM] You: <image omitted> have done upto this; going to do set questions mam
+[10/25/26, 7:00:49 AM] Rubhini Mam: We have silhouette score to know the efficient clusters
+[10/25/26, 7:01:05 AM] Rubhini Mam: Okay mam.. I'll check and update
+[10/25/26, 9:17:47 AM] You: But mam's explanation video is not there
+[10/25/26, 9:18:18 AM] You: Can you explain it mam?
+[10/25/26, 3:26:57 PM] Rubhini Mam: Silhouette Score
+
+The Silhouette Score measures how well a data point fits into its own cluster compared with the nearest alternative cluster.
+It considers two distances:
+a: Average distance from a data point to other points in its own cluster.
+b: Average distance from a data point to points in the nearest other cluster.
+[10/25/26, 3:28:22 PM] Rubhini Mam: <voice message omitted>
+[10/25/26, 3:28:38 PM] Rubhini Mam: <voice message omitted>
+[10/25/26, 5:15:38 PM] You: ok mam, thank you
+[10/25/26, 10:12:09 PM] Rubhini Mam: Keep learning🤝
+[10/25/26, 11:06:35 PM] You: <image omitted> is this coming under NLP mam? because text processing (email and sentimental analysis are texts)
+[10/26/26, 4:00:53 AM] Rubhini Mam: Yes mam.. To analyse the review or a sentence... NLP supports
+[10/26/26, 9:59:35 AM] You: K mam
+[10/26/26, 3:55:22 PM] You: https://www.linkedin.com/feed?contentTrackingId=jq3AJHGvSoWQGoEdpU%2BXLA%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product
+[10/26/26, 3:55:57 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7520430273503641603/
+[10/26/26, 3:58:15 PM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7520430983418970112/
+[10/26/26, 4:12:15 PM] Rubhini Mam: Hi Mam
+
+Myself Logeshwari. Since Rubhini Ma’am is on leave today, I’ll be handling the chats today.
+[10/26/26, 4:12:40 PM] Rubhini Mam: <voice message omitted>
+[10/26/26, 4:46:22 PM] You: Ok mam
+[10/26/26, 4:46:25 PM] You: Thank you
+[10/26/26, 4:48:59 PM] Rubhini Mam: Okay Sir
+[10/27/26, 11:27:23 PM] You: <image omitted>
+[10/27/26, 11:27:50 PM] You: <image omitted>
+[10/27/26, 11:30:47 PM] You: <image omitted>
+[10/27/26, 11:31:34 PM] You: SVM also supports for both classification and regression
+[10/27/26, 11:31:46 PM] You: please check this mam
+[10/28/26, 6:13:27 AM] Rubhini Mam: Yes SVM also supports it... Could you share the set question no.
+[10/28/26, 7:36:07 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 42 Days
+⏳ Remaining Days: 1054 Days
+📆 Remaining Duration Left: 35 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/28/26, 11:15:25 AM] You: 2
+[10/28/26, 11:15:51 AM] You: For this mam?
+[10/28/26, 11:17:14 AM] Rubhini Mam: Okay mam... Let me check it
+[10/28/26, 11:18:31 AM] Rubhini Mam: <voice message omitted>
+[10/28/26, 12:16:39 PM] You: ok mam
+[10/28/26, 4:38:46 PM] You: <image omitted> completed machine learning set 1 and 2 mam
+[10/28/26, 4:38:55 PM] Rubhini Mam: Let me check it mam
+[10/28/26, 4:39:00 PM] You: please send me set 3 also
+[10/28/26, 4:46:09 PM] You: <image omitted> like this if i do means it gave error
+[10/28/26, 4:47:08 PM] You: <image omitted> so I used loc for this and got output; is this correct mam?
+[10/28/26, 4:47:10 PM] Rubhini Mam: Share it mam
+[10/28/26, 4:47:25 PM] Rubhini Mam: <voice message omitted>
+[10/28/26, 4:47:56 PM] Rubhini Mam: <voice message omitted>
+[10/28/26, 4:56:10 PM] You: Ok mam
+[10/28/26, 4:56:43 PM] Rubhini Mam: <document omitted> 3.Python_Set_3-20260618T075620Z-3-001.zip
+[10/28/26, 4:58:01 PM] You: Thank you mam
+[10/28/26, 5:36:10 PM] Rubhini Mam: <image omitted>
+[10/28/26, 5:53:34 PM] Rubhini Mam: <image omitted>
+[10/28/26, 6:21:44 PM] Rubhini Mam: <image omitted>
+[10/28/26, 6:23:43 PM] Rubhini Mam: <image omitted>
+[10/28/26, 6:29:57 PM] Rubhini Mam: Excellent practice👏👏
+[10/28/26, 7:23:14 PM] You: <image omitted> central tendency assignment mam
+[10/28/26, 7:28:40 PM] Rubhini Mam: Good🌟
+[10/28/26, 7:42:01 PM] You: Thank you mam
+[10/28/26, 9:31:45 PM] Rubhini Mam: 🤝
+[10/29/26, 10:35:13 AM] Rubhini Mam: Email: premajohnson14@gmail.com
+Name: Prema J
+Mobile Number: 7338908882
+Current Module: Week-5-Data Science-Univariate Analysis
+Last Studied: This week
+Last Date: Wed Oct 28 2026 00:00:00 GMT+0530 (India Standard Time)
+Feedback: Yes I can understand but it will take some time to understand the topic.
+Anything: Ramisha Mam explains everything clearly. She and my mentor, Rubhini Mam, appreciate me for every small step, such as posting on LinkedIn and submitting assignments. Rubhini Mam also clarifies my doubts immediately and helps me understand the concepts better. Their appreciation, guidance, and encouragement motivate me to work harder, learn faster, and improve my skills every day.
+Mentor Name: 7305067045(Mrs.Rubhini)
+Mentor Reply Time Taken: ✅ Immediately (Within 15 minutes)
+[10/29/26, 10:43:56 AM] Rubhini Mam: Glad to hear that our explanations, guidance, and encouragement are motivating you! 
+
+Keep learning consistently, practicing regularly, and celebrating every small achievement. Each step forward helps you build stronger skills and confident✨✨
+
+Remember, we are our best marketers, so make your skills and achievements visible to others!
+[10/29/26, 10:45:38 AM] You: Ok mam
+[10/29/26, 12:23:52 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7521464065911803904/
+[10/29/26, 12:26:30 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7521464065911803904/
+[10/29/26, 12:28:01 PM] Rubhini Mam: Good🌟🌟
+[10/29/26, 12:28:44 PM] You: <image omitted> should i do this verification mam?
+[10/29/26, 12:35:26 PM] Rubhini Mam: <voice message omitted>
+[10/29/26, 12:37:41 PM] You: ok mam
+[10/29/26, 6:40:17 PM] You: <image omitted>
+[10/29/26, 6:41:54 PM] Rubhini Mam: 🎉 Congratulations, Prema! 🌟
+
+You’ve been selected as the Top Performer of the Week! 👏 Your consistent learning and active involvement in self-branding reflect your initiative and commitment to professional growth. Keep up the great work and continue inspiring others! 🚀
+[10/29/26, 6:42:10 PM] You: <image omitted>
+[10/29/26, 6:43:33 PM] You: <image omitted>
+[10/29/26, 6:44:05 PM] You: <image omitted> IQR assignment mam
+[10/29/26, 6:45:02 PM] Rubhini Mam: Good🌟🌟🌟🌟
+[10/29/26, 6:45:03 PM] You: Thank you very much mam
+[10/29/26, 6:45:24 PM] Rubhini Mam: Keep up the good work👏👏👏
+[10/30/26, 3:46:54 PM] You: <image omitted> mam told to convert these functions into class. completed mam
+[10/30/26, 3:51:10 PM] Rubhini Mam: <voice message omitted>
+[10/30/26, 3:56:22 PM] Rubhini Mam: <image omitted>
+[10/30/26, 3:58:41 PM] Rubhini Mam: <image omitted>
+[10/30/26, 4:00:17 PM] Rubhini Mam: <image omitted>
+[10/30/26, 4:00:56 PM] Rubhini Mam: <image omitted>
+[10/30/26, 4:02:00 PM] Rubhini Mam: <image omitted>
+[10/30/26, 4:05:20 PM] Rubhini Mam: <image omitted>
+[10/30/26, 4:05:23 PM] Rubhini Mam: Excellent work🌟🌟
+[10/30/26, 4:26:27 PM] You: Thank you mam
+[10/30/26, 4:27:27 PM] Rubhini Mam: Any LinkedIn post today?
+[10/30/26, 4:27:44 PM] You: No mam
+[10/30/26, 4:28:11 PM] Rubhini Mam: Okay mam...
+[10/30/26, 4:28:16 PM] You: I am posting weekly twice mam
+[10/30/26, 4:28:20 PM] You: Already did
+[10/30/26, 4:29:43 PM] Rubhini Mam: <voice message omitted>
+[10/30/26, 4:30:19 PM] You: Ok mam
+[10/30/26, 6:41:31 PM] You: <image omitted> for positive skewness:  Mean > Median > Mode
+[10/30/26, 6:41:50 PM] You: order is changed in that diagram mam
+[10/30/26, 6:44:08 PM] Rubhini Mam: <voice message omitted>
+[10/30/26, 6:46:45 PM] You: ok mam
+[10/31/26, 1:45:16 AM] You: <image omitted> Data preprocessing assignment mam.please check it
+[10/31/26, 6:39:24 AM] Rubhini Mam: Let me check it mam
+[10/31/26, 12:15:45 PM] You: K mam
+[10/31/26, 1:06:21 PM] Rubhini Mam: <image omitted>
+[10/31/26, 1:06:32 PM] Rubhini Mam: Good work✨✨✨
+[10/31/26, 4:53:08 PM] You: Thank you so much mam☺️☺️☺️☺️
+[10/31/26, 4:55:27 PM] Rubhini Mam: Keep learning🤗🤗🤗
+[11/1/26, 12:24:31 AM] You: <image omitted>
+[11/1/26, 12:25:14 AM] You: 🌳 *Decision Tree vs Random Forest in Machine Learning*
+
+Both Decision Tree and Random Forest are Supervised Machine Learning algorithms. Interestingly, both can be used for *Regression and Classification* problems.
+
+Let's understand the key differences:
+
+🔹 *Decision Tree*
+- Uses a tree-like structure to make predictions.
+- Easy to understand and interpret.
+- Can sometimes lead to overfitting.
+
+🔹 *Random Forest*
+- Combines multiple Decision Trees.
+- Uses majority voting for classification.
+- Uses averaging for regression.
+- Often provides more stable predictions and reduces overfitting.
+
+💡 Easy Way to Remember:
+
+🌳 One tree = Decision Tree
+
+🌲🌲🌲 Multiple trees working together = Random Forest
+
+Every algorithm has its own advantages. Choosing the right model depends on the dataset and evaluation metrics.
+
+#MachineLearning #DecisionTree #RandomForest #Regression #Classification #Python #ScikitLearn #DataScience #LearningJourney
+[11/1/26, 12:00:26 PM] You: <image omitted>
+[11/1/26, 12:00:57 PM] You: 📘 *Understanding Support Vector Machine (SVM) in Machine Learning!*
+
+Have you ever wondered how a machine learning model learns to distinguish between two different groups of data?
+
+Let's understand SVM!
+
+SVM learns from previously labelled training data. During training, it identifies patterns and relationships between the features and their corresponding classes.
+
+Once training is completed, it uses what it has learned to predict the class of new, unseen data.
+
+For example, imagine an email application that receives thousands of emails. By learning from previously labelled emails, an SVM model can help identify whether a new email is Spam or Not Spam.
+
+One interesting thing about SVM is that it can also handle complex datasets using different kernel functions.
+
+💡 *My Learning:* Understanding how algorithms learn from data and make predictions is an important step in Machine Learning.
+
+Keep Learning, Keep Growing! 🚀
+
+#MachineLearning #SVM #Python #DataScience #AI #LearningJourney
+[11/1/26, 5:47:22 PM] Rubhini Mam: Choosing the right model depends on the problem statement, dataset characteristics, and appropriate evaluation metrics."
+[11/1/26, 5:47:30 PM] Rubhini Mam: A small correction mam
+[11/1/26, 6:17:46 PM] You: Ok mam
+[11/1/26, 6:17:54 PM] You: Thank you
+[11/2/26, 11:52:07 AM] You: https://www.linkedin.com/feed/update/urn:li:activity:7522905634019930112/
+[11/2/26, 11:54:09 AM] Rubhini Mam: Superb👏👏👏
+[11/2/26, 11:55:37 AM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7522906609711243266/
+[11/2/26, 11:59:06 AM] Rubhini Mam: Tag extra add pannunga mam
+[11/2/26, 11:59:45 AM] You: ok mam
+[11/2/26, 12:25:58 PM] Rubhini Mam: <voice message omitted>
+[11/2/26, 12:35:39 PM] You: LMS portal means mam?
+[11/2/26, 12:35:50 PM] Rubhini Mam: <voice message omitted>
+[11/2/26, 12:37:23 PM] You: <image omitted>
+[11/2/26, 12:37:24 PM] You: yes mam
+[11/2/26, 12:38:39 PM] Rubhini Mam: <voice message omitted>
+[11/2/26, 12:40:49 PM] You: its clear mam
+[11/2/26, 12:40:49 PM] You: no plm
+[11/2/26, 12:41:26 PM] Rubhini Mam: Okay mam... Thank you
+[11/2/26, 12:44:04 PM] Rubhini Mam: <voice message omitted>
+[11/2/26, 1:14:44 PM] You: Hope ai app is working fine in mobile mam
+[11/2/26, 1:15:10 PM] You: Will check in website
+[11/2/26, 1:16:40 PM] Rubhini Mam: Okay mam.. Thanks
+[11/2/26, 1:22:12 PM] You: In mobile browser also working mam
+[11/2/26, 1:24:39 PM] Rubhini Mam: Okay mam... Thanks for the instant check
+[11/2/26, 1:28:23 PM] You: It's my pleasure mam
+[11/2/26, 1:30:35 PM] Rubhini Mam: 🤝🤝
+[11/3/26, 12:15:11 AM] You: <image omitted> Z-score: converting normal distribution to standard normal distribution ; in that blue arrow is it typing mistake mam?
+[11/3/26, 12:27:24 AM] You: <image omitted> Completed Univariate mam
+[11/3/26, 10:07:58 AM] Rubhini Mam: Excellent👏👏
+[11/3/26, 10:08:44 AM] Rubhini Mam: Yes mam.... It's typo
+[11/3/26, 11:36:59 AM] You: Ok mam
+[11/3/26, 12:10:48 PM] Rubhini Mam: <voice message omitted>
+[11/3/26, 12:23:50 PM] You: Ok mam
+[11/3/26, 12:52:10 PM] You: <image omitted>
+[11/3/26, 12:55:58 PM] Rubhini Mam: Done
+[11/3/26, 12:57:25 PM] You: K mam
+[11/3/26, 11:42:34 PM] You: <image omitted>
+[11/3/26, 11:42:50 PM] You: <image omitted>
+[11/3/26, 11:47:11 PM] You: <image omitted> As mam's lecture, "relationship btw two columns is correlation; difference between 2 columns is covariance;" but it says covariance like this what mam's says for correlation(positive correlation means input is directly proportional to output, negative means inversely proportional)
+[11/3/26, 11:48:16 PM] You: <image omitted>
+[11/3/26, 11:48:49 PM] You: <image omitted>
+[11/3/26, 11:49:58 PM] You: after seeing this, i got confused; please explain it cleary with example mam
+[11/4/26, 3:21:44 AM] You: <image omitted>
+[11/4/26, 7:37:03 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 49 Days
+⏳ Remaining Days: 1047 Days
+📆 Remaining Duration Left: 34 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[11/4/26, 10:05:23 AM] Rubhini Mam: <voice message omitted>
+[11/4/26, 11:26:46 AM] You: ok mam
+[11/4/26, 11:35:49 AM] Rubhini Mam: <voice message omitted>
+[11/4/26, 11:36:56 AM] Rubhini Mam: <voice message omitted>
+[11/4/26, 3:18:53 PM] You: <image omitted> i am getting this
+[11/4/26, 3:19:19 PM] You: <image omitted> but for the same dataset mam getting this
+[11/4/26, 3:19:35 PM] You: which one is correct mam
+[11/4/26, 3:21:24 PM] Rubhini Mam: <voice message omitted>
+[11/4/26, 3:22:38 PM] You: no mam, i did exactly as per the video
+[11/4/26, 3:24:57 PM] Rubhini Mam: <voice message omitted>
+[11/4/26, 3:25:29 PM] You: ok mam
+[11/4/26, 3:30:25 PM] Rubhini Mam: <voice message omitted>
+[11/4/26, 7:37:28 PM] You: Homoscedasticity = Constant error variance.
+
+Heteroscedasticity = Changing error variance.
+[11/4/26, 8:17:01 PM] You: please explain the uses of these in validating model mam;
+[11/4/26, 9:49:46 PM] Rubhini Mam: <voice message omitted>
+[11/4/26, 9:54:40 PM] You: if heteroscedasticity presents means how to do transformation mam? in this transformation means?
+[11/4/26, 9:56:00 PM] Rubhini Mam: <voice message omitted>
+[11/4/26, 10:32:40 PM] You: ok mam, thank you
+[11/4/26, 11:09:10 PM] You: <image omitted> Mam, in previous update, this pause icon is not there in center; and previous one is easy to access like pause ,forward everything; but this version hides the letters while pausing the video ; is there any possibility to change like before ; that is more comfortable to study
+[11/5/26, 2:23:56 AM] You: <image omitted> In this for p value condition is there to check; p<0.05; like that for Tteststatistic value, is any condition there?
+[11/5/26, 9:58:49 AM] Rubhini Mam: <voice message omitted>
+[11/5/26, 10:00:01 AM] Rubhini Mam: <voice message omitted>
+[11/5/26, 11:32:42 AM] You: Ok mam
+[11/5/26, 11:33:24 AM] You: <image omitted>
+[11/5/26, 11:33:36 AM] You: If I pause the video to take notes, these are hidden
+[11/5/26, 11:35:21 AM] Rubhini Mam: <voice message omitted>
+[11/5/26, 11:36:04 AM] You: <video omitted>
+[11/5/26, 11:36:58 AM] You: <voice message omitted>
+[11/5/26, 11:38:04 AM] You: Yes mam
+[11/5/26, 11:39:34 AM] Rubhini Mam: Let me check
+[11/5/26, 11:57:02 AM] You: k mam
+[11/5/26, 11:58:17 AM] You: please pin me my study hours schedule mam;
+[11/5/26, 11:58:46 AM] Rubhini Mam: <voice message omitted>
+[11/5/26, 12:01:26 PM] You: that i dont have mam, my whatsapp's old msgs are deleted; that why i asked you mam
+[11/5/26, 12:02:27 PM] Rubhini Mam: <voice message omitted>
+[11/5/26, 12:07:46 PM] You: ok mam
+[11/5/26, 12:16:01 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7523998729192779776/
+[11/5/26, 12:16:26 PM] Rubhini Mam: Superb👏👏👏
+[11/5/26, 12:17:31 PM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7523999307168129024/
+[11/5/26, 12:21:01 PM] Rubhini Mam: Noted... Keep up the good work👏👏👏
+[11/5/26, 3:36:50 PM] You: <image omitted>
+[11/5/26, 3:37:49 PM] You: <image omitted> Completed and submitted the assignments upto this session in github mam
+[11/5/26, 3:38:10 PM] Rubhini Mam: Let me check it mam
+[11/5/26, 3:40:20 PM] Rubhini Mam: <image omitted>
+[11/5/26, 3:41:05 PM] Rubhini Mam: <image omitted>
+[11/5/26, 3:42:49 PM] Rubhini Mam: <image omitted>
+[11/5/26, 3:45:08 PM] Rubhini Mam: <image omitted>
+[11/5/26, 3:45:13 PM] Rubhini Mam: Excellent work🌟🌟🌟
+[11/5/26, 3:47:19 PM] You: Thank you mam
+[11/5/26, 3:51:08 PM] Rubhini Mam: Keep learning🤝
+[11/5/26, 3:54:57 PM] You: While using hope ai app to see videos sometimes it's loading not playing mam
+[11/5/26, 3:55:01 PM] You: Most of the time
+[11/5/26, 3:56:32 PM] You: Website working properly in both and laptop
+[11/5/26, 4:08:44 PM] Rubhini Mam: Refresh and check it mam
+[11/5/26, 4:24:52 PM] You: Checked.but same plm
+[11/5/26, 4:24:57 PM] You: Mam
+[11/5/26, 4:25:13 PM] Rubhini Mam: In mobile app?
+[11/5/26, 4:26:56 PM] You: Yes mam
+[11/5/26, 4:27:20 PM] Rubhini Mam: <voice message omitted>
+[11/5/26, 4:27:53 PM] You: K mam
+[11/5/26, 4:48:20 PM] Rubhini Mam: 🎉 Congratulations, Prema! 🌟
+
+You’ve been selected as the *Top Performer of the Week!* 👏 Your dedication to learning and active involvement in self-branding reflect your initiative and commitment to professional growth. Keep learning, growing, and inspiring others! 🚀
+
+We’re planning to feature your achievement on the *Hope AI LinkedIn profile and Ramisha Rani Mam’s LinkedIn profile*. Please confirm if we may tag your LinkedIn profile in the appreciation post. 😊
+[11/5/26, 5:11:40 PM] Rubhini Mam: Could you share a screen recording mam?
+[11/5/26, 6:18:59 PM] You: Thankyou very much mam 😀🤗🤗🤗
+[11/5/26, 6:19:16 PM] You: Sure mam
+[11/5/26, 6:19:39 PM] Rubhini Mam: Keep moving🤝 with the same rhythm
+[11/5/26, 6:20:38 PM] You: Now it's okay mam
+[11/5/26, 6:20:42 PM] You: If I face it again
+[11/5/26, 6:20:47 PM] You: will send mam
+[11/5/26, 6:21:53 PM] Rubhini Mam: Okay mam... Noted
+[11/5/26, 6:22:05 PM] You: Ok mam☺️
+[11/6/26, 7:53:28 PM] You: Truly grateful for this acknowledgment mam
+[11/6/26, 10:11:09 PM] Rubhini Mam: Keep exploring💥💥
+[11/11/26, 7:40:33 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 56 Days
+⏳ Remaining Days: 1040 Days
+📆 Remaining Duration Left: 34 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[11/11/26, 12:30:49 PM] You: <image omitted>
+[11/11/26, 12:34:47 PM] You: 📘 *Why Do We Need Boosting in Machine Learning?*
+
+Imagine building a Machine Learning model that makes some incorrect predictions.
+
+Instead of starting from scratch, what if we could improve its performance by learning from its previous mistakes? 🤔
+
+That's the interesting idea behind Boosting!
+
+Boosting is widely used in Machine Learning because it helps build powerful predictive models by combining multiple learners.
+
+It is particularly useful when we want to improve prediction performance on complex datasets.
+
+In this series, I'll explore three popular Boosting algorithms:
+
+🔹 AdaBoost
+🔹 XGBoost
+🔹 LightGBM
+
+Let's explore how each algorithm works and understand their differences step by step!
+
+💡 *Learning Question:*
+
+Have you explored any Boosting algorithm before? Which one interests you the most?
+
+
+#MachineLearning #ArtificialIntelligence #DataScience #BoostingAlgorithms #EnsembleLearning #AdaBoost #XGBoost #LightGBM #GradientBoosting #DeepLearning #PredictiveAnalytics #SupervisedLearning #Classification #Regression #DecisionTrees #ModelOptimization #FeatureEngineering #PythonProgramming #DataAnalytics #AIProjects #MachineLearningEngineer #DataScientist #LearningJourney #TechCommunity #WomenInTech #ContinuousLearning
+[11/11/26, 12:39:09 PM] Rubhini Mam: <voice message omitted>
+[11/11/26, 12:48:40 PM] You: 📘 *Why Do We Need Boosting in Machine Learning?*
+
+Imagine building a Machine Learning model that makes some incorrect predictions.
+
+How can we make that model better? Boosting helps by allowing new models to learn from the mistakes made by previous models. 🤔
+
+That's the interesting idea behind Boosting!
+
+Boosting is widely used in Machine Learning because it helps build powerful predictive models by combining multiple learners.
+
+It is particularly useful when we want to improve prediction performance on complex datasets.
+
+In this series, I'll explore three popular Boosting algorithms:
+
+🔹 AdaBoost (Adaptive Boosting)
+🔹 XGBoost (Extreme Gradient Boosting)
+🔹 LightGBM (Light Gradient Boosting Machine)
+
+Let's explore how each algorithm works and understand their differences step by step!
+
+💬 *Let's learn and grow together!*
+
+Which Boosting algorithm would you like to explore first – AdaBoost, XGBoost, or LightGBM?
+
+Share your thoughts in the comments! 🚀
+
+#MachineLearning #ArtificialIntelligence #DataScience #BoostingAlgorithms #EnsembleLearning #AdaBoost #XGBoost #LightGBM #GradientBoosting #SupervisedLearning #PredictiveAnalytics #DecisionTrees #PythonProgramming #DataAnalytics #MachineLearningConcepts #AIInnovation #DeepLearning #DataScienceLearning #WomenInTech #TechCommunity #ContinuousLearning #LearningJourney
+[11/11/26, 12:50:33 PM] Rubhini Mam: Done mam... Tag Ramisha mam
+[11/11/26, 12:50:46 PM] You: ok mam
+[11/11/26, 12:50:58 PM] Rubhini Mam: <voice message omitted>
+[11/11/26, 12:58:19 PM] You: https://www.linkedin.com/feed/update/urn:li:share:7526183896888082432/
+[11/11/26, 1:00:06 PM] Rubhini Mam: 👏👏
+[11/11/26, 1:02:16 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7526184621529595904/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB7_gekBfVwY8D6xfcjUKInYvrNovgDWXFc
+[11/11/26, 1:05:18 PM] Rubhini Mam: Okay mam.... Done
+[11/11/26, 4:58:36 PM] You: <image omitted>
+[11/11/26, 4:58:47 PM] You: completed data analysis assignment mam
+[11/11/26, 4:59:00 PM] Rubhini Mam: Let me check it
+[11/11/26, 4:59:20 PM] Rubhini Mam: Share the github link mam
+[11/11/26, 4:59:46 PM] You: https://github.com/premajohnson1
+[11/11/26, 5:02:42 PM] You: Mam, can you please explain Data Studio Add data concept; its not working for me
+[11/11/26, 5:04:21 PM] Rubhini Mam: <voice message omitted>
+[11/11/26, 5:05:04 PM] You: <image omitted>
+[11/11/26, 5:05:26 PM] You: explain from scratch mam; i couldnt load any data
+[11/11/26, 5:05:33 PM] You: like csv file also
+[11/11/26, 5:07:27 PM] Rubhini Mam: <voice message omitted>
+[11/11/26, 5:07:53 PM] You: <image omitted>
+[11/11/26, 5:09:33 PM] Rubhini Mam: <voice message omitted>
+[11/11/26, 6:27:53 PM] You: yes mam
+[11/11/26, 6:27:56 PM] You: i have done it
+[11/11/26, 6:28:01 PM] You: still facing the rror
+[11/11/26, 6:28:03 PM] You: error
+[11/11/26, 6:29:35 PM] Rubhini Mam: We'll connect and check now mam
+[11/11/26, 6:32:26 PM] You: ok mam
+[11/11/26, 6:34:18 PM] Rubhini Mam: https://meet.google.com/iyv-bvnf-qpw
+[11/11/26, 6:44:43 PM] Rubhini Mam: UCI Repository
+[11/11/26, 6:53:55 PM] Rubhini Mam: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:17:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[11/11/26, 7:41:23 PM] You: <image omitted> completed seaborn assignment mam
+[11/11/26, 9:11:38 PM] Rubhini Mam: Okay mam... I'll update now
+[11/11/26, 9:15:48 PM] Rubhini Mam: <image omitted>
+[11/11/26, 9:17:18 PM] Rubhini Mam: <image omitted>
+[11/11/26, 9:17:34 PM] Rubhini Mam: <image omitted>
+[11/11/26, 9:17:41 PM] Rubhini Mam: Appreciate your successful completion👏👏
+[11/11/26, 9:21:20 PM] Rubhini Mam: <image omitted>
+[11/11/26, 9:22:00 PM] Rubhini Mam: <voice message omitted>
+[11/11/26, 9:22:37 PM] You: k mam
+[11/11/26, 10:45:04 PM] You: https://datastudio.google.com/reporting/5a809d62-9326-4151-94b6-2f59dca894fe
+[11/11/26, 10:45:47 PM] You: <image omitted>
+[11/12/26, 7:41:23 AM] Rubhini Mam: <image omitted>
+[11/12/26, 7:41:38 AM] Rubhini Mam: Give access permission to my official mail id mam
+[11/12/26, 9:09:12 AM] You: Please share your Mail id mam
+[11/12/26, 10:04:38 AM] Rubhini Mam: <voice message omitted>
+[11/12/26, 10:04:52 AM] Rubhini Mam: doubtclarify3team@gmail.com
+[11/12/26, 11:56:09 AM] You: Here power cut mam
+[11/12/26, 11:56:48 AM] You: I ll do asap
+[11/12/26, 11:57:01 AM] Rubhini Mam: Okay mam
+[11/12/26, 1:38:32 PM] You: Done mam
+[11/12/26, 2:07:00 PM] Rubhini Mam: <image omitted>
+[11/12/26, 2:07:26 PM] Rubhini Mam: <voice message omitted>
+[11/12/26, 2:10:37 PM] You: ok mam
+[11/12/26, 2:10:56 PM] Rubhini Mam: Add and share it
+[11/12/26, 2:11:01 PM] You: k mam
+[11/12/26, 4:32:34 PM] You: <image omitted>
+[11/12/26, 4:32:35 PM] You: done mam
+[11/12/26, 4:35:16 PM] You: <image omitted> Assignment mam
+[11/12/26, 4:39:08 PM] Rubhini Mam: <image omitted>
+[11/12/26, 4:39:14 PM] Rubhini Mam: Let me check it mam
+[11/12/26, 4:49:50 PM] Rubhini Mam: <image omitted>
+[11/12/26, 4:51:00 PM] Rubhini Mam: <image omitted>
+[11/12/26, 4:52:10 PM] Rubhini Mam: Excellent work👏👏
+[11/12/26, 4:58:50 PM] You: thank you mam
+[11/12/26, 5:00:27 PM] Rubhini Mam: Keep learning🤝
+[11/12/26, 5:46:05 PM] Rubhini Mam: 🎉 Congratulations, Prema! 🌟
+
+You’ve been selected as the Top Performer of the Week! 👏 Your consistent learning and efforts toward professional positioning reflect your initiative and commitment to personal growth. Keep up the great work and continue inspiring others! 🚀
+[11/12/26, 6:40:54 PM] You: I am so happy to hear this mam
+[11/12/26, 6:41:09 PM] You: Thank you so much🤗🤗🤗🤗
+[11/12/26, 6:41:59 PM] Rubhini Mam: Be consistent 🎉🎉🎉
+[11/12/26, 6:42:15 PM] You: Ok mam🤗🤗
+[11/12/26, 6:42:25 PM] Rubhini Mam: 👍🏻
+[11/12/26, 10:01:39 PM] You: 🚀 *AdaBoost (Adaptive Boosting) – Understanding How Boosting Improves Machine Learning Models!*
+
+While learning Machine Learning, I explored AdaBoost and understood how multiple weak learners can work together to create a stronger model.
+
+Here are some additional concepts I learned:
+
+🔹 *1. What is a Weak Learner?*  
+A weak learner is a model that performs slightly better than random guessing. Decision Stumps (a decision tree with only one split) are commonly used in AdaBoost.
+
+🔹 *2. What is Sample Weight?*  
+Every training sample gets a weight. Initially, all samples have equal weights. When a model makes incorrect predictions, those samples receive higher weights.
+
+🔹 *3. What is Model Weight?*  
+AdaBoost gives more importance to better-performing models when combining their predictions.
+
+🔹 *4. What is Sequential Learning?*  
+Unlike Bagging, AdaBoost trains models sequentially. Each new model focuses more on the mistakes made by previous models.
+
+🔹 *5. How Does AdaBoost Make the Final Prediction?*  
+It combines predictions from multiple weak learners using weighted voting for classification.
+
+- Bagging → Models are trained independently (often in parallel).
+- Boosting → Models are trained sequentially.
+- AdaBoost → Focuses more on previously misclassified samples.
+
+📌 *Python Library:*
+from sklearn.ensemble import AdaBoostClassifier
+
+AdaBoost can also be used for regression with AdaBoostRegressor.
+
+As I continue my Machine Learning journey, I am focusing on understanding not just the algorithms but also their practical applications and interview concepts.
+
+💬 Have you explored AdaBoost? Share your learning experience in the comments!
+
+#MachineLearning #AdaBoost #AdaptiveBoosting #BoostingAlgorithms #EnsembleLearning #ArtificialIntelligence #AI #DataScience #DataAnalytics #Python #PythonProgramming #ScikitLearn #MachineLearningAlgorithms #DeepLearning #SupervisedLearning #DecisionTree #RandomForest #ClassificationAlgorithms #PredictiveModeling #ModelTraining #WeakLearners #DataScienceJourney #AIJourney  #PythonDeveloper #AspiringDataScientist #LearningEveryday #ContinuousLearning #TechLearning #WomenInTech #WomenInAI #LinkedInLearning
+[11/12/26, 10:02:14 PM] You: <image omitted>
+[11/13/26, 9:48:40 AM] Rubhini Mam: <voice message omitted>
+[11/13/26, 9:49:44 AM] Rubhini Mam: <voice message omitted>
+[11/13/26, 11:19:16 AM] You: 🚀 *AdaBoost (Adaptive Boosting) – Understanding How Boosting Improves Machine Learning Models!*
+
+While learning Machine Learning, I explored AdaBoost and understood how multiple weak learners can work together to create a stronger model.
+
+Here are some additional concepts I learned:
+
+🔹 *1. What is a Weak Learner?*  
+A weak learner is a model that performs slightly better than random guessing. Decision Stumps (a decision tree with only one split) are commonly used in AdaBoost.
+
+🔹 *2. What is Sample Weight?*  
+Every training sample gets a weight. Initially, all samples have equal weights. When a model makes incorrect predictions, those samples receive higher weights.
+
+🔹 *3. What is Model Weight?*  
+AdaBoost gives more importance to better-performing models when combining their predictions.
+
+🔹 *4. What is Sequential Learning?*  
+Unlike Bagging, AdaBoost trains models sequentially. Each new model focuses more on the mistakes made by previous models.
+
+🔹 *5. How Does AdaBoost Make the Final Prediction?*  
+It combines predictions from multiple weak learners using weighted voting for classification.
+
+💡 *Key Differences: Bagging vs. Boosting*
+
+- *Bagging* → Models are trained independently (often in parallel).
+- *Boosting* → Models are trained sequentially.
+
+📌 *Python Library:*
+
+python
+from sklearn.ensemble import AdaBoostClassifier
+
+
+AdaBoost can also be used for regression with AdaBoostRegressor.
+
+As I continue my Machine Learning journey, I am focusing on understanding not just the algorithms but also their practical applications and interview concepts.
+
+💬 Have you explored AdaBoost? Share your learning experience in the comments!
+
+#MachineLearning #AdaBoost #AdaptiveBoosting #BoostingAlgorithms #EnsembleLearning #ArtificialIntelligence #AI #DataScience #DataAnalytics #Python #PythonProgramming #ScikitLearn #MachineLearningAlgorithms #DeepLearning #SupervisedLearning #DecisionTree #RandomForest #ClassificationAlgorithms #PredictiveModeling #ModelTraining #WeakLearners #DataScienceJourney #AIJourney #PythonDeveloper #AspiringDataScientist #LearningEveryday #ContinuousLearning #TechLearning #WomenInTech #WomenInAI #LinkedInLearning
+[11/13/26, 11:36:11 AM] Rubhini Mam: Done
+[11/13/26, 3:02:04 PM] You: <image omitted>
+[11/13/26, 3:15:29 PM] Rubhini Mam: Okay mam
+[11/13/26, 3:15:47 PM] Rubhini Mam: Share the link once posted
+[11/13/26, 6:11:02 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7526986870661103616/
+[11/13/26, 6:11:13 PM] You: linkedin.com/feed/update/urn:li:groupPost:14291017-7526987424162308096
+[11/13/26, 6:15:06 PM] Rubhini Mam: Let me check it mam
+[11/13/26, 6:24:56 PM] Rubhini Mam: Next time, add the needed hashtags mam..
+[11/13/26, 6:28:25 PM] You: ok mam
+[11/13/26, 6:34:47 PM] You: Thank you mam🤗🤗🤗
+[11/13/26, 6:37:18 PM] Rubhini Mam: Keep exploring🤝
+[11/13/26, 10:55:26 PM] You: <image omitted> In SelectKalgorithm, for i in kbest: This loop is not necessary mam
+[11/13/26, 11:08:32 PM] You: <image omitted> And here its R2 value not ChiSquare. Am i correct mam?
+[11/14/26, 12:17:03 AM] You: <image omitted> Is this correct mam? I have uploaded it in github. Please check
+[11/14/26, 12:56:38 AM] You: <image omitted> y_test is missing in every functions
+[11/14/26, 12:57:36 AM] You: <image omitted> i have added y_test. please check it
+[11/14/26, 1:19:43 AM] You: Here CKD dataset is used for both Regression and Classification; but CKD suits for classification only even the regression didnt give error because of adding get_dummies; Is it correct mam?
+[11/14/26, 1:21:46 AM] You: <image omitted>
+[11/14/26, 9:44:10 AM] Rubhini Mam: If there is multiple set of selected columns loop is needed to iterate
+[11/14/26, 9:45:09 AM] Rubhini Mam: <voice message omitted>
+[11/14/26, 9:45:39 AM] Rubhini Mam: Yes mam
+[11/14/26, 9:47:29 AM] Rubhini Mam: <voice message omitted>
+[11/14/26, 9:54:18 AM] Rubhini Mam: <image omitted> Try with classifier models
+[11/14/26, 9:55:06 AM] Rubhini Mam: <image omitted>
+[11/14/26, 12:00:43 PM] You: Mam
+[11/14/26, 12:01:11 PM] You: I have some doubts
+[11/14/26, 12:01:28 PM] You: Can you share the gmeet link
+[11/14/26, 2:26:24 PM] Rubhini Mam: <voice message omitted>
+[11/14/26, 3:07:02 PM] You: its ok mam. i have more doubts. once you are free, we can connect mam.
+[11/14/26, 3:23:15 PM] Rubhini Mam: Okay mam... Noted
+[11/14/26, 5:12:10 PM] You: <image omitted> RFE assignment done mam
+[11/14/26, 9:23:52 PM] Rubhini Mam: Let me check it mam
+[11/14/26, 9:26:21 PM] Rubhini Mam: <image omitted>
+[11/14/26, 9:27:29 PM] Rubhini Mam: <image omitted>
+[11/14/26, 9:29:09 PM] Rubhini Mam: <image omitted>
+[11/14/26, 9:29:50 PM] Rubhini Mam: <image omitted>
+[11/14/26, 9:31:04 PM] Rubhini Mam: <image omitted>
+[11/14/26, 9:31:21 PM] Rubhini Mam: Good practice💥💥💥
+[11/14/26, 10:00:04 PM] You: Thank you mam
+[11/15/26, 7:00:08 AM] Rubhini Mam: 🤝
+[11/15/26, 11:59:14 PM] You: <image omitted>
+[11/16/26, 12:00:43 AM] You: 🚀 *Learning XGBoost: Another Powerful Machine Learning Algorithm!*
+
+How can Machine Learning models continuously improve their predictions?
+
+While learning about boosting algorithms, I explored *XGBoost (Extreme Gradient Boosting)*.
+
+One interesting thing I learned is that XGBoost uses gradient information to minimize prediction errors and improve model performance.
+
+💡 Some important things I learned:
+🔹 It is based on Gradient Boosting.
+🔹 Uses Decision Trees as base learners.
+🔹 Builds trees sequentially.
+🔹 Uses regularization to control overfitting.
+🔹 Supports both Classification and Regression.
+
+Every new algorithm gives me a better understanding of how Machine Learning works behind the scenes.
+
+✨ Learning step by step, growing every day!
+
+#XGBoost #MachineLearning #GradientBoosting #ArtificialIntelligence #DataScience #Python #MLAlgorithms #ContinuousLearning
+[11/16/26, 12:01:12 AM] You: <image omitted>
+[11/16/26, 12:02:14 AM] You: 🌱 *Exploring LightGBM: Making Machine Learning Faster and More Efficient!*
+
+What if we could train powerful Machine Learning models efficiently, even with large datasets?
+
+That's where *LightGBM (Light Gradient Boosting Machine)* comes into the picture!
+
+While exploring LightGBM, I learned about one of its interesting techniques: *Leaf-wise Tree Growth*.
+
+💡 Key things I learned:
+🔹 Uses Gradient Boosting.
+🔹 Follows Leaf-wise Tree Growth.
+🔹 Offers fast training.
+🔹 Uses memory efficiently.
+🔹 Works with large datasets.
+🔹 Supports Classification and Regression.
+
+One important takeaway from my learning:
+
+Different algorithms use different techniques to improve model performance. Understanding these differences helps us choose the right algorithm for the right problem.
+
+✨ Keep Learning | Keep Exploring | Keep Growing!
+
+#LightGBM #MachineLearning #GradientBoosting #DataScience #ArtificialIntelligence #Python #MLAlgorithms #LearningJourney
+[11/16/26, 12:06:16 AM] You: <document omitted> ML Project ideas:
+Bike Rental Demand Prediction dataset
+[11/16/26, 12:06:43 AM] You: https://archive.ics.uci.edu/dataset/608/traffic+flow+forecasting
+[11/16/26, 12:06:57 AM] You: https://archive.ics.uci.edu/dataset/483/behavior+of+the+urban+traffic+of+the+city+of+sao+paulo+in+brazil
+[11/16/26, 12:07:29 AM] You: Traffic flow forecasting
+[11/16/26, 12:07:58 AM] You: Please guide with this mam tomorrow
+[11/16/26, 9:42:24 AM] Rubhini Mam: Good morning! 
+Let me check it mam
+[11/16/26, 10:38:55 AM] Rubhini Mam: Good💥💥
+[11/16/26, 10:39:29 AM] Rubhini Mam: Okay mam... Post it
+[11/16/26, 10:40:29 AM] Rubhini Mam: Good✨✨
+[11/16/26, 10:40:46 AM] Rubhini Mam: Kindly move on
+[11/16/26, 10:41:54 AM] Rubhini Mam: <voice message omitted>
+[11/16/26, 10:42:10 AM] You: Ok mam
+[11/16/26, 10:43:02 AM] Rubhini Mam: Shall we connect mam?
+[11/16/26, 11:20:01 AM] You: Baby woke up mam
+[11/16/26, 11:21:09 AM] You: Please give me sometime mam
+[11/16/26, 11:21:50 AM] Rubhini Mam: Okay mam... I scheduled meet ro another person... Let me know your available to me bit earlier
+[11/16/26, 11:21:54 AM] Rubhini Mam: No issues
+[11/16/26, 1:07:23 PM] You: Ok mam
+[11/16/26, 3:39:39 PM] You: mam
+[11/16/26, 3:43:56 PM] Rubhini Mam: Mam... I'll recah you
+[11/16/26, 3:46:49 PM] You: ok mam
+[11/16/26, 3:47:04 PM] - [Call]
+[11/16/26, 6:23:58 PM] You: mam
+[11/16/26, 6:24:23 PM] You: available ah?
+[11/16/26, 6:29:13 PM] Rubhini Mam: In  a phone call mam
+[11/16/26, 6:30:10 PM] You: ok mam
+[11/16/26, 6:32:39 PM] You: <document omitted> hour.csv
+[11/16/26, 6:32:39 PM] You: <document omitted> Readme.txt
+[11/16/26, 6:32:39 PM] You: <document omitted> day.csv
+[11/16/26, 6:33:07 PM] Rubhini Mam: https://meet.google.com/ooi-zacm-ioc
+[11/16/26, 7:04:46 PM] Rubhini Mam: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:32:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[11/16/26, 11:21:50 PM] You: <image omitted> R2 value is very low mam for this dataset
+[11/16/26, 11:22:06 PM] You: <image omitted>
+[11/17/26, 6:41:14 AM] Rubhini Mam: Convert the label into classes as Low,Medium and High and create a model
+[11/17/26, 6:41:18 AM] - This business is now using a secure service from Meta to manage this chat. Click to learn more.
+[11/17/26, 8:24:53 AM] You: Ok mam
+[11/17/26, 10:02:33 AM] Rubhini Mam: Good
+[11/17/26, 12:31:33 PM] You: <image omitted>
+[11/17/26, 12:34:26 PM] Rubhini Mam: Received your Random Forest results, mam. Accuracy is 55% overall, with the Medium class performing lowest at 0.42 F1-score.
+Try the same with only changing the model (XGClassifier)
+[11/17/26, 2:35:17 PM] You: <image omitted>
+[11/17/26, 2:35:32 PM] You: XGboost classifier output mam
+[11/17/26, 2:38:08 PM] Rubhini Mam: <voice message omitted>
+[11/17/26, 2:48:40 PM] You: Ok mam
+[11/17/26, 4:38:04 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7528412871605538816/
+[11/17/26, 4:39:03 PM] Rubhini Mam: Okay mam.. Thanks for sharing it
+[11/17/26, 6:14:59 PM] You: https://www.researchgate.net/publication/363256780_Forest_Fire_Prediction_Using_K-Mean_Clustering_and_Random_Forest_Classifier
+[11/17/26, 6:15:17 PM] You: guide me mam
+[11/17/26, 6:15:55 PM] You: https://archive.ics.uci.edu/dataset/222/bank+marketing?utm_source=chatgpt.com
+[11/17/26, 6:16:17 PM] You: 1) Forest fire prediction
+[11/17/26, 6:16:35 PM] You: banking term deposit prediction
+[11/17/26, 6:16:46 PM] You: 3)banking loan approval prediction
+[11/17/26, 6:19:27 PM] Rubhini Mam: Let me check it mam. We will review the Forest Fire, Bank term deposit, and Loan Approval datasets and guide you shortly.
+[11/17/26, 6:19:59 PM] You: ok mam
+[11/17/26, 6:23:33 PM] Rubhini Mam: <voice message omitted>
+[11/17/26, 6:23:45 PM] Rubhini Mam: <voice message omitted>
+[11/17/26, 6:26:02 PM] You: ok mam
+[11/17/26, 6:39:49 PM] You: https://www.kaggle.com/code/shree0910/ev-battery-failure-prediction#1.-Load-the-Dataset
+[11/17/26, 6:41:44 PM] Rubhini Mam: <voice message omitted>
+[11/17/26, 6:50:28 PM] You: Cement Sales Forecast Prediction using Machine Learning
+
+Developed a Machine Learning-based forecasting solution to analyze historical cement sales data, identify demand patterns, and generate future sales predictions for data-driven business planning.
+
+🔹 Data Analysis – Analyzed historical cement sales data to identify trends, patterns, and key business insights.
+
+🔹 Data Preprocessing – Cleaned and prepared the dataset for reliable model development and prediction.
+
+🔹 Feature Engineering – Selected and transformed relevant variables to improve the quality of predictive modeling.
+
+🔹 Machine Learning – Developed and evaluated predictive models to forecast future cement sales.
+
+🔹 Model Evaluation – Assessed model performance and analyzed prediction results to identify a suitable forecasting approach.
+
+🔹 Business Application – Converted model outputs into practical insights that can support sales planning, demand understanding, and data-driven decision-making.
+
+🔹 Web Application – Built a web-based application to make the forecasting solution interactive and easier to use.
+
+🎯 Objective: Bridge my Cement Industry experience with AI and Machine Learning to transform historical business data into actionable predictive insights.
+
+Tools & Technologies: Python | Pandas | NumPy | Scikit-learn | Machine Learning | Data Analysis | Forecasting | Streamlit
+[11/17/26, 6:54:45 PM] Rubhini Mam: Dataset is available?
+[11/17/26, 6:58:05 PM] You: Yeah
+[11/17/26, 7:13:43 PM] - [Call]
+[11/17/26, 7:14:38 PM] You: It's nishanth anna project mam
+[11/17/26, 7:14:39 PM] - AI from Meta receives messages to improve AI quality and generate messages for this business. Click to learn more.
+[11/17/26, 7:15:06 PM] You: I just sent to ask some doubts
+[11/17/26, 7:15:33 PM] You: Ok mam
+[11/17/26, 7:18:56 PM] Rubhini Mam: <voice message omitted>
+[11/17/26, 7:19:22 PM] Rubhini Mam: Let me know your queries
+[11/17/26, 7:20:51 PM] You: <voice message omitted>
+[11/17/26, 7:27:27 PM] Rubhini Mam: <voice message omitted>
+[11/17/26, 7:32:19 PM] You: ok mam
+[11/17/26, 7:33:43 PM] You: <voice message omitted>
+[11/17/26, 7:37:59 PM] Rubhini Mam: <voice message omitted>
+[11/17/26, 7:39:09 PM] You: ok mam
+[11/18/26, 7:29:21 PM] You: mam
+[11/18/26, 7:30:42 PM] You: Is it enough to do 3 to 4 examples in  Univariate and Bivariate?
+[11/18/26, 9:38:30 PM] Rubhini Mam: Yes mam
+[11/18/26, 9:44:43 PM] You: Ok mam
+[11/19/26, 1:21:20 PM] You: <image omitted>
+[11/19/26, 1:21:40 PM] You: created model mam, working on choosing best one
+[11/19/26, 1:23:00 PM] Rubhini Mam: That's superb🎉🎉
+Good progress
+[11/19/26, 1:41:16 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7529093465196933120/
+[11/19/26, 1:48:14 PM] You: https://www.linkedin.com/groups/14291017/
+[11/19/26, 2:13:07 PM] Rubhini Mam: Let me check itmam
+[11/19/26, 2:14:06 PM] Rubhini Mam: Done mam... Superb
+[11/19/26, 3:01:08 PM] You: <image omitted> for this nominal input features, one hot encoding is correct mam?
+[11/19/26, 3:01:55 PM] You: or should we use label encoder?
+[11/19/26, 3:03:37 PM] You: <image omitted> If i apply label encoding, the looks like this
+[11/19/26, 3:03:40 PM] Rubhini Mam: For nominal features, one-hot encoding is correct, mam —a small correction, label encoder is not suitable as it adds artificial order. One-hot keeps categories independent without assuming ranking.
+
+If the value can be ordered based on ranking... Label encoder can be used
+[11/19/26, 3:04:32 PM] You: but  here education and marital status it takes as order right? so we cant use label encoder. am i right mam?
+[11/19/26, 3:05:26 PM] Rubhini Mam: <image omitted> This col can be labelled
+[11/19/26, 3:06:01 PM] You: duration also i removed mam
+[11/19/26, 3:06:30 PM] Rubhini Mam: Why mam
+[11/19/26, 3:07:29 PM] You: because in my scenerio, i want to predict whether that persons will deposit or not.. for that before making the call only it has to tell
+[11/19/26, 3:07:42 PM] You: can we connect mam?
+[11/19/26, 3:08:44 PM] Rubhini Mam: Okay mam... Currently in a meet
+[11/19/26, 3:08:59 PM] You: ok mam
+[11/19/26, 3:09:50 PM] You: so here shall i remove education and duration mam?
+[11/19/26, 3:18:03 PM] Rubhini Mam: We'll discuss
+[11/19/26, 3:18:23 PM] You: K mam
+[11/19/26, 3:32:34 PM] - [Call]
+[11/19/26, 3:55:20 PM] You: mam
+[11/19/26, 3:55:44 PM] You: shall we connect now?
+[11/19/26, 4:11:57 PM] Rubhini Mam: I'll reach you mam
+[11/19/26, 4:22:05 PM] You: Sorry mam. I will call you later. I have to take care of my right now
+[11/19/26, 4:22:30 PM] You: My baby*
+[11/19/26, 4:25:22 PM] Rubhini Mam: Okay mam..no worries. Or please share a voice note... I'll response back
+[11/19/26, 6:12:50 PM] Rubhini Mam: 🎉 Congratulations, Prema! 🌟
+
+You’ve been selected as the Top Performer of the Week! 👏 Your dedicated efforts toward achieving your goals reflect your determination, focus, and commitment to growth. Keep up the momentum and continue reaching new milestones! 🚀
+
+We’re planning to feature your achievement on the Hope AI LinkedIn profile and Ramisha Rani Mam’s LinkedIn profile. Please confirm if we may tag your LinkedIn profile in the appreciation post. 😊
+[11/19/26, 11:13:53 PM] You: Thank you very much mam🥰🥰
+[11/19/26, 11:14:33 PM] You: I went to hospital mam for my baby's checkup.
+[11/20/26, 7:18:43 AM] Rubhini Mam: You're most welcome, mam 😀 No worries at all, hope your baby's checkup went well. Take good care and keep going — we're so proud of you!
+[11/20/26, 6:07:14 PM] Rubhini Mam: I need your location/District name
+[11/20/26, 6:10:59 PM] You: Tirunelveli
+[11/20/26, 6:11:07 PM] You: Paapanasam mam
+[11/20/26, 6:12:12 PM] Rubhini Mam: Okay mam. Noted
+[11/21/26, 8:18:23 PM] You: Mam, have you asked this
+[11/21/26, 8:19:13 PM] You: Last 2 days I couldn't properly concentrate on my studies mam
+[11/21/26, 8:19:20 PM] You: Now only I am resuming
+[11/21/26, 8:19:57 PM] You: Also pin my study routine chat mam
+[11/22/26, 7:52:53 AM] Rubhini Mam: Thanks for sharing, mam 😀We understand — it's okay you couldn't concentrate the last 2 days. Great that you are resuming now, keep going, you are doing well!
+[11/22/26, 7:53:03 AM] Rubhini Mam: It's already pinned mam
+[11/22/26, 11:29:39 AM] You: <image omitted>
+[11/22/26, 11:29:48 AM] You: Not showing mam
+[11/22/26, 11:30:21 AM] You: Also ask this mam tomorrow
+[11/22/26, 4:06:24 PM] Rubhini Mam: <image omitted>
+[11/22/26, 4:07:10 PM] Rubhini Mam: [Forwarded] https://github.com/Nishanth091123/sales-forecast-app
+[11/22/26, 4:07:11 PM] You: Remove and once again do mam
+[11/22/26, 4:07:21 PM] Rubhini Mam: Kindly go through his github link
+[11/22/26, 4:07:27 PM] You: Ok mam
+[11/22/26, 4:08:28 PM] Rubhini Mam: Learning Plan -Prema
+
+Learning duration - 6hrs per day 
+
+Month-1
+Week 0: Ground Work
+Week 1: Travel Path (Career Direction)
+Week 2: Python
+Week 3: Machine Learning – Regression
+Week 4.1: Classification
+Week 4.2: Clustering
+Week 4.3: Optimized Coding & Error Handling
+Add-on: Personal Branding
+Week 5: Data Science - Univariate Analysis 
+Week 6: Data Science - Bivariate Analysis
+Week 7; Data Visualization 
+
+Month-2
+Week 8.1: Advanced ML- Feature Selection 
+Week 8.2: Advanced ML- Dimensionality Reduction
+Advanced Techniques 
+Week 9.1: ML and Data Science Capstone Project 
+Week 9.2:  Web Development using Flask
+Week 10: Recommendation System
+Week 10.1: MySql
+Week 11: Deep learning 
+
+Month-3
+Week 12: Time Series Analysis 
+Week 13: NLP
+Week 14: ChatGPT API – Advanced LLM Techniques
+Week 14.1: Flask Web Application  for Gen AI.
+Week 15: Real-Time Gen AI Applications
+Week 16: RAG (Retrieval Augmented Generation)
+Week 17: AI Agents – AutoGen
+Week 18: LangChain – AI Agent Framework
+Week 19: LangGraph – AI Agent Framework
+
+Month-4
+Week 19.1: Autonomous Agentic AI Application Handson
+Week 20: MCP
+Week 21: Vertex AI ( Agent Platform)
+Week 22: Deployment on GCP
+Week 23: AWS Sagemaker
+
+(Optional)
+Week 9.3:  Web Development Shortcut Approoch using Django
+Week 9.4: Web Development Detailed Approach using Django
+
+Important Note (Must to follow):
+1) Attend Technical & HR Mock Interviews Every 15 Days
+Regularly attend both Technical and HR Mock Interviews to improve your interview readiness and confidence.
+2) LinkedIn, Naukri & Resume Preparation – After 75% Course Completion
+Once you complete 75% of the course, optimize your LinkedIn and Naukri profiles and prepare your professional resume with the guidance of Akalya (HR & Placement Team).
+3) Be Active & Build Your LinkedIn Network
+Stay active on LinkedIn and consistently build relevant professional connections by following your Mentor’s guidance.
+4) Practice Set Questions After Every Module
+Complete the set questions after finishing each module. This practice is essential for strengthening your concepts and preparing for interviews. Consult your Mentor whenever you need guidance.
+5) Post Your Project Presentation Video on LinkedIn
+Share your Project Presentation Video on LinkedIn as per your Mentor’s guidance. This will help showcase your skills, projects, and learning journey to your professional network.
+[11/22/26, 4:12:00 PM] - [System notification]
+[11/22/26, 4:12:06 PM] You: Ok mam
+[11/22/26, 4:12:27 PM] You: Thank you
+[11/22/26, 6:07:49 PM] You: mam
+[11/22/26, 6:08:00 PM] You: sorry for disturbing you
+[11/22/26, 6:08:20 PM] You: is it possible to connect now for 5 mins?
+[11/22/26, 6:09:48 PM] - [Call]
+[11/23/26, 9:57:23 AM] Rubhini Mam: <voice message omitted>
+[11/23/26, 1:02:28 PM] You: ok mam
+[11/23/26, 1:03:53 PM] You: 📊 *Before building a Machine Learning model, have you checked your categorical data?*
+
+During data preprocessing, converting categorical values into numerical format is an important step.
+
+But one interesting thing I learned is that *not all categorical columns should be encoded in the same way!*
+
+For example:
+- If categories have a meaningful order, we need to consider ordinal encoding.
+- If categories have no natural order, One-Hot Encoding is often a suitable choice.
+
+Encoding is not just about converting words into numbers. It is about representing data in a way that helps Machine Learning algorithms learn meaningful patterns.
+
+A small preprocessing decision can make a difference in how a model interprets the data.
+
+Every day, learning one concept at a time and connecting it with practical examples! 🚀
+
+What encoding technique have you used in your Machine Learning projects?
+
+#MachineLearning #DataScience #ArtificialIntelligence #Python #DataPreprocessing #CategoricalData #CategoricalEncoding #OneHotEncoding #LabelEncoding #OrdinalEncoding #MLAlgorithms
+[11/23/26, 1:04:44 PM] You: <image omitted>
+[11/23/26, 1:07:11 PM] Rubhini Mam: Good morning mam! Superb explanation 😀 Your understanding is spot on — for nominal features without order like City one-hot encoding is correct, and for ordinal data like Education label encoding can be used when ranking matters. Well done on connecting it to practical examples, keep sharing!
+[11/23/26, 1:08:35 PM] Rubhini Mam: <voice message omitted>
+[11/23/26, 1:18:38 PM] You: <image omitted>
+[11/23/26, 1:21:40 PM] Rubhini Mam: Well clear👏👏
+[11/23/26, 1:21:59 PM] You: Ok mam
+[11/23/26, 3:04:25 PM] You: mam
+[11/23/26, 3:04:37 PM] You: shall we connect now
+[11/23/26, 3:08:39 PM] Rubhini Mam: Yes mam...
+[11/23/26, 3:14:12 PM] You: send me gmeet link
+[11/23/26, 3:17:38 PM] Rubhini Mam: https://meet.google.com/ptt-dnwo-qmq
+[11/23/26, 3:19:32 PM] You: joined mam
+[11/23/26, 3:56:26 PM] Rubhini Mam: Thank you for joining the HOPE_ULTRAVIEWER/GMEET_TIME: 00:43:00 . I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[11/23/26, 3:56:53 PM] You: thank you for the clarification mam
+[11/23/26, 3:57:13 PM] Rubhini Mam: Welcome🤝
+[11/23/26, 4:08:17 PM] You: 1. Class Weight Adjustment
+Give more importance to the minority class during model training.
+LogisticRegression(class_weight='balanced')
+
+
+
+- None: All classes get equal weight.
+- 'balanced': The model automatically gives higher weight to the minority class.
+2. Sampling Techniques
+Change the distribution of the training dataset.
+
+Two common methods:
+- Oversampling (SMOTE): Increase minority-class samples.
+- Undersampling: Reduce majority-class samples.
+Example:
+from imblearn.over_sampling import SMOTEsmote = SMOTE(random_state=42)X_train_resampled, y_train_resampled = smote.fit_resample(X_train, y_train)
+
+
+
+Important: Apply sampling only to the training dataset, not the test dataset.
+3. Threshold Adjustment
+Normally, classification uses a default threshold of 0.5.
+
+You can change it to 0.3 to make the model more likely to predict the positive class.
+y_prob = model.predict_proba(X_test)[:, 1]y_pred = (y_prob >= 0.3).astype(int)
+
+
+
+Here:
+- 0.5: Default threshold.
+- 0.3: Lower threshold.
+- Lower threshold generally increases Recall but may decrease Precision.
+[11/23/26, 4:08:42 PM] You: these are you said mam? anything i missed?
+[11/23/26, 4:23:29 PM] Rubhini Mam: Yes mam... And finally the factors used to train a model
+[11/23/26, 4:46:24 PM] Rubhini Mam: <voice message omitted>
+[11/23/26, 6:37:00 PM] You: factor means input features mam?
+[11/23/26, 6:38:14 PM] Rubhini Mam: Yes mam...
+[11/23/26, 6:48:21 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7530620096734703616/
+[11/23/26, 6:48:33 PM] You: linkedin.com/feed/update/urn:li:groupPost:14291017-7530620691725844480
+[11/23/26, 6:49:58 PM] Rubhini Mam: Noted 👏
+[11/23/26, 6:50:10 PM] Rubhini Mam: Keep up the great work🎉
+[11/24/26, 11:59:26 AM] You: mam
+[11/24/26, 11:59:53 AM] You: while doing feature selection chi square doesnt accept the negative value
+[11/24/26, 12:00:56 PM] You: <image omitted> my dataset has negative value for the column Days_since_previous_contacts
+[11/24/26, 12:02:11 PM] You: chatgbt suggests this:
+[11/24/26, 12:02:13 PM] You: Solution 2: Use f_classif
+Another option is to change your scoring function.
+[11/24/26, 12:02:27 PM] You: from sklearn.feature_selection import SelectKBest, f_classif
+
+kbest = SelectKBest(score_func=f_classif, k=5)
+
+fit1 = kbest.fit(independent, dependent)
+
+selectk_features = fit1.transform(independent)
+[11/24/26, 12:02:59 PM] You: what should i do mam?
+[11/24/26, 12:03:51 PM] Rubhini Mam: <voice message omitted>
+[11/24/26, 12:05:02 PM] You: statistical measures ??
+[11/24/26, 12:08:42 PM] Rubhini Mam: <voice message omitted>
+[11/24/26, 12:10:57 PM] You: ok mam
+[11/25/26, 7:36:37 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 70 Days
+⏳ Remaining Days: 1026 Days
+📆 Remaining Duration Left: 34 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[11/25/26, 12:51:46 PM] You: <image omitted> kindly check it mam
+[11/25/26, 12:52:50 PM] You: <image omitted> Here i checked macro F1 score to give equal importance to both classes; is this correct mam?
+[11/25/26, 12:56:10 PM] Rubhini Mam: Let me check it mam
+[11/25/26, 12:56:43 PM] Rubhini Mam: <voice message omitted>
+[11/25/26, 12:57:37 PM] You: K mam
+[11/25/26, 1:05:10 PM] Rubhini Mam: Mam... Share the link
+[11/25/26, 1:05:30 PM] You: https://github.com/premajohnson1/ML-and-DS-Capstone-Project
+[11/25/26, 1:13:34 PM] Rubhini Mam: <image omitted> How many features have been selected for final model creation?
+[11/25/26, 1:18:41 PM] You: now tested with 6 mam
+[11/25/26, 1:19:13 PM] Rubhini Mam: <voice message omitted>
+[11/25/26, 1:19:17 PM] Rubhini Mam: ??
+[11/25/26, 1:20:35 PM] You: ok mam; so now i have to test with that 6 features only instead of giving all
+[11/25/26, 1:20:39 PM] You: right mam?
+[11/25/26, 1:22:12 PM] Rubhini Mam: <image omitted>
+[11/25/26, 1:25:53 PM] Rubhini Mam: <voice message omitted>
+[11/25/26, 1:29:35 PM] You: <voice message omitted>
+[11/25/26, 1:39:21 PM] Rubhini Mam: <voice message omitted>
+[11/25/26, 1:42:02 PM] You: ok mam
+[11/25/26, 7:16:10 PM] You: mam
+[11/25/26, 7:16:14 PM] You: <image omitted>
+[11/25/26, 7:16:37 PM] You: please check this file   term_deposit_prediction-final
+[11/25/26, 8:30:59 PM] You: <voice message omitted>
+[11/25/26, 9:25:21 PM] Rubhini Mam: Yes this flow is correct mam... Finally for the random forest you can check with multiple parameter combinatios also
+[11/25/26, 9:34:22 PM] You: multiple parameter combination means? Hyperparameter Tuning????
+[11/25/26, 9:34:34 PM] You: <image omitted>
+[11/25/26, 9:54:55 PM] Rubhini Mam: <voice message omitted>
+[11/25/26, 9:58:03 PM] You: ok mam
+[11/26/26, 10:13:39 AM] You: Good morning mam
+[11/26/26, 10:13:57 AM] You: Please check this mam
+[11/26/26, 10:16:27 AM] Rubhini Mam: Good morning! Let me check now
+[11/26/26, 10:16:38 AM] You: <voice message omitted>
+[11/26/26, 10:19:31 AM] Rubhini Mam: <voice message omitted>
+[11/26/26, 10:36:51 AM] Rubhini Mam: <voice message omitted>
+[11/26/26, 1:29:39 PM] You: mam
+[11/26/26, 1:29:59 PM] You: shall we connect now mam
+[11/26/26, 1:31:04 PM] Rubhini Mam: <voice message omitted>
+[11/26/26, 1:31:48 PM] You: ok mam
+[11/26/26, 2:22:28 PM] Rubhini Mam: Are you available
+[11/26/26, 3:13:17 PM] You: Sorry mam
+[11/26/26, 3:13:42 PM] You: Baby wokeup correctly on tht time
+[11/26/26, 3:14:01 PM] You: Within half an hour I will connect mam
+[11/26/26, 3:14:51 PM] Rubhini Mam: No worries at all, mam 🤝 Please take care of the baby, we can connect in half an hour as you said.
+[11/26/26, 3:37:36 PM] You: 📊 *Cross-Validation in Machine Learning | K-Fold vs Stratified K-Fold*
+
+How do we know whether our Machine Learning model performs well, not just on one dataset split, but consistently?
+
+Let's understand Cross-Validation with simple examples!
+
+🔹 *1. What is Cross-Validation?*
+
+It is a technique used to evaluate how well a Machine Learning model performs by testing it on different portions of the dataset.
+
+🔹 *2. K-Fold Cross-Validation*
+
+Imagine we have 100 customer records.
+
+- Divide the dataset into 5 equal groups.
+- Use 1 group for testing and the remaining 4 for training.
+- Repeat this process 5 times.
+- Calculate the average performance.
+
+This helps us understand how consistently our model performs.
+
+🔹 *3. Stratified K-Fold Cross-Validation*
+
+Let's understand this with an Email Spam Detection example.
+
+Imagine our dataset contains:
+- 90 Normal emails (90%)
+- 10 Spam emails (10%)
+
+We divide this dataset into 5 folds.
+
+With Stratified K-Fold:
+- Each fold contains approximately 18 Normal emails.
+- Each fold contains approximately 2 Spam emails.
+
+So, every fold maintains approximately the same 90:10 class distribution.
+
+*Why is this important?*
+
+We don't want some folds to have very few spam emails while others have more. Maintaining a similar class distribution helps us evaluate the model more fairly.
+
+💡 *Key Difference:*
+
+K-Fold → Divides data into K groups.
+
+Stratified K-Fold → Divides data into K groups while maintaining the class distribution.
+
+Cross-validation helps us evaluate our models more reliably.
+
+Understanding these techniques is an important step in building better Machine Learning models!
+
+#MachineLearning #ArtificialIntelligence #CrossValidation #KFold #StratifiedKFold #DataScience #Python #ModelEvaluation #MachineLearningJourney #ContinuousLearning
+[11/26/26, 3:38:04 PM] You: <image omitted>
+[11/26/26, 3:45:26 PM] Rubhini Mam: <voice message omitted>
+[11/26/26, 6:45:52 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7531706659883343872/
+[11/26/26, 6:46:08 PM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7531707282271846401/
+[11/26/26, 6:50:45 PM] Rubhini Mam: Noted mam
+[11/26/26, 6:53:01 PM] You: mam
+[11/26/26, 6:53:10 PM] You: can you please connect now
+[11/26/26, 6:53:51 PM] Rubhini Mam: 5 mins mam
+[11/26/26, 6:54:03 PM] You: k mam
+[11/26/26, 6:55:52 PM] Rubhini Mam: 🏆 Top Performer of the Week – Prema
+
+Congratulations, Prema, on being selected as this week's Top Performer!
+
+Your dedicated approach to upskilling and active involvement in self-branding reflect your determination to achieve your career goals. Your commitment to strengthening both your technical skills and professional presence is highly appreciable.
+
+Keep building your expertise, showcasing your skills, and moving confidently towards your career aspirations. Wishing you continued success!
+[11/26/26, 6:57:36 PM] Rubhini Mam: This message was deleted
+[11/26/26, 6:58:07 PM] Rubhini Mam: Share your  mail id mam
+[11/26/26, 6:58:32 PM] You: joined mam
+[11/26/26, 6:58:46 PM] You: premajohnson14@gmail.com
+[11/26/26, 6:59:27 PM] Rubhini Mam: <voice message omitted>
+[11/26/26, 7:01:54 PM] You: Thank you so much mam🤗🤗🤗
+[11/26/26, 7:04:17 PM] Rubhini Mam: Keep up this momentum👏👏
+[11/26/26, 7:18:55 PM] Rubhini Mam: Thank you for joining the HOPE_ULTRAVIEWER/GMEET_TIME: 00:15:00 . I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[11/27/26, 12:00:33 AM] You: <image omitted> Kindly check it mam
+[11/27/26, 9:36:53 AM] Rubhini Mam: Good morning! 
+Let me check it mam
+[11/27/26, 9:40:25 AM] - [System notification]
+[11/27/26, 10:07:05 AM] Rubhini Mam: <image omitted>
+[11/27/26, 10:09:07 AM] Rubhini Mam: <image omitted>
+[11/27/26, 10:09:21 AM] Rubhini Mam: Good work👏🏼👏🏼
+[11/27/26, 12:24:19 PM] You: Thank you mam
+[11/27/26, 12:26:46 PM] Rubhini Mam: Kindly move on to the next module
+[11/27/26, 12:28:18 PM] You: Ok mam...I have started
+[11/27/26, 12:28:32 PM] Rubhini Mam: Deployment?
+[11/27/26, 12:42:29 PM] You: Studying Web development using flask mam
+[11/27/26, 12:53:05 PM] Rubhini Mam: Okay mam... Good
+[11/27/26, 12:53:10 PM] Rubhini Mam: In a interview meet
+[11/27/26, 1:29:12 PM] You: K mam
+[11/27/26, 4:07:52 PM] You: mam. i have a doubt
+[11/27/26, 4:09:23 PM] You: <image omitted> while feature selection, model is trained using that 10 features and trained using training dataset.     X_train, X_test, y_train, y_test = train_test_split(
+        indep_X,
+        dep_Y,
+        test_size=0.25,
+        random_state=0,
+        stratify=dep_Y
+    )
+[11/27/26, 4:09:27 PM] Rubhini Mam: Kindly share it mam
+[11/27/26, 4:11:21 PM] You: <image omitted> like that the same ratio i splited training and testing set and trained using the same 10 features in a seperate file for random forest, why the matrix and report changed like this
+[11/27/26, 4:11:42 PM] Rubhini Mam: In a call mam
+[11/27/26, 4:11:49 PM] You: k mam
+[11/27/26, 4:30:20 PM] Rubhini Mam: <voice message omitted>
+[11/27/26, 4:48:34 PM] You: ok mam. i will check
+[11/27/26, 4:52:01 PM] Rubhini Mam: Okay mam
+[11/27/26, 7:02:10 PM] You: <image omitted>
+[11/27/26, 7:02:59 PM] You: thank you for the recognition mam; but the comment is wrongly tagged
+[11/27/26, 7:08:38 PM] You: kindly check it mam
+[11/27/26, 7:32:43 PM] Rubhini Mam: Let me check mam
+[11/27/26, 7:42:45 PM] Rubhini Mam: <voice message omitted>
+[11/27/26, 7:45:28 PM] You: ok mam
+[11/28/26, 10:58:53 AM] You: good morning mam
+[11/28/26, 10:59:27 AM] You: <image omitted> now i got the same output in both. Thanks for the clarification mam
+[11/28/26, 11:02:57 AM] Rubhini Mam: Okay mam... Good ... Kindly note down it
+[11/28/26, 11:06:52 AM] You: ok mam
+[11/28/26, 1:06:31 PM] You: mam
+[11/28/26, 1:07:45 PM] You: <image omitted> can you please explain this step by step
+[11/28/26, 1:36:32 PM] You: mam
+[11/28/26, 6:55:38 PM] Rubhini Mam: 1.Blueprint – Used to organize and manage application routes separately.
+
+2.render_template – Used to display HTML pages on the frontend.
+
+3.request – Used to access data submitted by the user.
+
+4.main = Blueprint("main", _name_) – Creates a Blueprint for managing routes.
+
+5.@main.route("/") – Defines the home page URL.
+
+6.def home(): – Defines the function executed when the home page is accessed.
+
+return render_template("register.html") – Displays the registration form.
+
+7.@main.route("/register", methods=["POST"]) – Defines a route to receive submitted form data.
+
+8.def register(): – Handles the submitted registration details.
+
+9.request.form["name"] – Retrieves the user's name as a string.
+
+10.int(request.form["age"]) – Retrieves and converts the age into an integer.
+
+11.float(request.form["fee"]) – Retrieves and converts the fee into a decimal-capable numerical value.
+[11/28/26, 6:56:50 PM] You: Today leave ah mam
+[11/28/26, 7:30:04 PM] Rubhini Mam: <voice message omitted>
+[11/28/26, 9:19:38 PM] You: ok mam
+[11/29/26, 7:14:38 AM] Rubhini Mam: Yes mam
+[11/30/26, 11:29:17 AM] You: mam
+[11/30/26, 11:29:36 AM] Rubhini Mam: Good morning
+[11/30/26, 11:30:00 AM] You: shall we connect now mam
+[11/30/26, 11:33:04 AM] Rubhini Mam: I'll share the link mam
+[11/30/26, 11:35:16 AM] - [System notification]
+[11/30/26, 11:38:42 AM] Rubhini Mam: Kindly check your mail, the link has been shared
+[11/30/26, 11:40:51 AM] You: not yet received mam
+[11/30/26, 11:41:55 AM] Rubhini Mam: Is this your id?
+[11/30/26, 11:43:02 AM] You: Smam
+[11/30/26, 11:45:56 AM] Rubhini Mam: Discussion Session on Doubts
+Monday 30 Nov, 11:40 pm – Tuesday 1 Dec, 12:00 pm
+Google Meet joining info
+Video call link: https://meet.google.com/euz-mfkg-ezt
+[11/30/26, 11:46:01 AM] You: joined
+[11/30/26, 11:46:02 AM] You: mam
+[11/30/26, 11:46:39 AM] Rubhini Mam: 👍🏻
+[11/30/26, 12:26:02 PM] Rubhini Mam: Thank you for joining the HOPE_ULTRAVIEWER/GMEET_TIME: 00:20:00 . I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[12/1/26, 1:09:08 PM] You: <image omitted>
+[12/1/26, 1:12:17 PM] Rubhini Mam: Let me go through the content mam
+[12/1/26, 1:13:38 PM] Rubhini Mam: Choosing the right algorithm and optimizing its hyperparameters using GridSearchCV can enhance model performance and generalization.
+[12/1/26, 1:13:55 PM] Rubhini Mam: <voice message omitted>
+[12/1/26, 1:15:42 PM] You: ok mam, i ll correct it
+[12/1/26, 1:17:16 PM] Rubhini Mam: Okay mam
+[12/1/26, 1:22:05 PM] You: 🚀 *Another step forward in my Machine Learning journey!*
+
+While working with different ML algorithms, I learned that selecting an algorithm alone is not enough. We also need to experiment with different hyperparameter values.
+
+That's when I explored *GridSearchCV* in Scikit-learn.
+
+One important thing I learned is that GridSearchCV uses Cross-Validation to evaluate different parameter combinations, helping us make a more reliable choice rather than depending on a single train-test split.
+
+Model building is not just about training an algorithm. It is also about experimenting, evaluating, and improving its performance.
+
+Every concept I learn brings me one step closer to understanding real-world Machine Learning applications.
+
+#MachineLearning #Python #GridSearchCV #ScikitLearn #HyperparameterTuning #ArtificialIntelligence #LearningJourney
+[12/1/26, 1:23:10 PM] You: <image omitted>
+[12/1/26, 1:24:08 PM] Rubhini Mam: Superb work mam! Your GridSearchCV post is very clear and well structured — the explanation, example and visuals all look great. You can go ahead and share it on LinkedIn.
+[12/1/26, 1:29:05 PM] You: k mam
+[12/1/26, 1:30:13 PM] Rubhini Mam: Kindly share the link after posting
+[12/1/26, 1:38:06 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7533441675449303040/
+[12/1/26, 1:41:07 PM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7533442288501395456/
+[12/1/26, 1:54:41 PM] Rubhini Mam: Thanks for sharing
+[12/1/26, 3:56:07 PM] You: <image omitted> what is gunicorn and in my code how to find that version mam
+[12/1/26, 3:56:31 PM] You: <image omitted>
+[12/1/26, 3:56:58 PM] You: <image omitted> in this place mam?
+[12/1/26, 3:59:18 PM] Rubhini Mam: <voice message omitted>
+[12/1/26, 4:28:47 PM] You: i didnt use that previously mam
+[12/1/26, 4:29:04 PM] You: so pip show gunicorn not shown;
+[12/1/26, 4:29:41 PM] You: should i newly add now mam
+[12/1/26, 4:31:32 PM] Rubhini Mam: <voice message omitted>
+[12/1/26, 5:45:23 PM] Rubhini Mam: 🎉 Congratulations, Prema J!
+
+Being recognized as the Top Performer for eight consecutive weeks is a remarkable achievement! Your dedication, consistency, and commitment to upskilling have earned you a special award and certificate of recognition.👏
+
+We encourage you to maintain the same momentum, strengthen your expertise, and establish yourself in this evolving AI era.
+
+Our management team has shared an email regarding this recognition and is awaiting your response. Kindly check your email and respond at your earliest convenience.
+
+Keep inspiring others through your dedication and achievements! 🎉💐💐
+[12/2/26, 1:04:23 AM] You: K mam
+[12/2/26, 1:05:14 AM] You: Thank you very much mam🤗🤗🤗🥰
+[12/2/26, 6:59:16 AM] Rubhini Mam: Welcome and keep shining via your dedication🎉🎉🎉🎉
+[12/2/26, 7:42:25 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 77 Days
+⏳ Remaining Days: 1019 Days
+📆 Remaining Duration Left: 33 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[12/2/26, 11:17:48 AM] You: Ok mam 🤩
+[12/2/26, 11:19:30 AM] Rubhini Mam: I conveyed with HR.. Kindly share a mail from your side
+[12/2/26, 11:19:42 AM] You: Ok mam
+[12/2/26, 1:04:48 PM] You: <image omitted>
+[12/2/26, 1:12:41 PM] Rubhini Mam: <voice message omitted>
+[12/2/26, 1:26:49 PM] You: K mam
+[12/2/26, 4:00:45 PM] You: <image omitted>
+[12/2/26, 4:01:12 PM] You: cant we select it in folder wise mam?
+[12/2/26, 4:05:05 PM] Rubhini Mam: Yes you can select mam
+[12/2/26, 4:05:21 PM] You: it shows only repositories;
+[12/2/26, 4:05:26 PM] You: how to select mam
+[12/2/26, 4:06:31 PM] Rubhini Mam: <voice message omitted>
+[12/2/26, 4:06:57 PM] You: s mam
+[12/2/26, 4:08:41 PM] Rubhini Mam: <voice message omitted>
+[12/2/26, 4:34:08 PM] You: ok mam, thank you
+[12/2/26, 4:37:26 PM] Rubhini Mam: Keep moving
+[12/2/26, 5:21:31 PM] You: https://web-development-using-flask-1.onrender.com/
+[12/2/26, 5:23:48 PM] Rubhini Mam: Let me check mam
+[12/2/26, 5:25:51 PM] Rubhini Mam: <image omitted>
+[12/2/26, 5:26:01 PM] Rubhini Mam: <voice message omitted>
+[12/2/26, 6:29:30 PM] You: S mam
+[12/2/26, 6:30:48 PM] Rubhini Mam: <voice message omitted>
+[12/2/26, 6:32:16 PM] You: While giving 10 feature selection it gave these
+[12/2/26, 6:32:56 PM] You: <image omitted>
+[12/2/26, 6:33:04 PM] You: <image omitted>
+[12/2/26, 6:36:58 PM] Rubhini Mam: <voice message omitted>
+[12/2/26, 6:41:32 PM] You: One month
+[12/2/26, 6:44:53 PM] Rubhini Mam: <image omitted>
+[12/2/26, 6:45:17 PM] Rubhini Mam: <image omitted>
+[12/2/26, 6:45:52 PM] Rubhini Mam: <voice message omitted>
+[12/2/26, 6:56:14 PM] You: no mam, now i ll try and update
+[12/2/26, 6:58:40 PM] Rubhini Mam: Okay mam
+[12/3/26, 6:57:50 PM] Rubhini Mam: 🎉 Congratulations, Prema! 🌟
+
+You’ve been selected as the Top Performer of the Week! Your consistent efforts toward upskilling reflect your dedication, discipline, and commitment to continuous growth. Keep up the momentum and continue inspiring others!
+[12/3/26, 7:01:14 PM] You: Thank you so much for this recognition mam! 😊 I’m really happy.Special thanks to you for the continuous support, guidance, and encouragement. This recognition motivates me to learn more, improve my skills, and give my best. ❤️
+[12/3/26, 7:03:19 PM] Rubhini Mam: Welcome mam! We're so happy for you — your hard work truly deserves this. Keep going, we are always here to support you 💜
+[12/3/26, 8:15:46 PM] You: <image omitted> without months mam
+[12/3/26, 8:18:13 PM] You: <image omitted>
+[12/3/26, 8:18:13 PM] You: With months
+[12/3/26, 9:46:36 PM] Rubhini Mam: No big jump noted in the accuracy with months... 
+So it's good to move without months.. Mam
+[12/3/26, 9:47:52 PM] You: Ok mam
+[12/3/26, 9:48:49 PM] Rubhini Mam: Create web application with these features mam
+[12/3/26, 9:49:52 PM] You: ok mam
+[12/4/26, 1:04:25 PM] You: mam...how can i do deployement on render again after completing the changes in web app
+[12/4/26, 1:05:33 PM] Rubhini Mam: Save and Using Commit mam
+[12/4/26, 1:09:03 PM] You: https://web-development-using-flask-1.onrender.com/
+[12/4/26, 1:09:41 PM] Rubhini Mam: Currently in s meet.. Let me check and update
+[12/4/26, 1:10:07 PM] You: k mam
+[12/4/26, 3:43:26 PM] Rubhini Mam: <image omitted>
+[12/4/26, 3:48:11 PM] You: Ok mam. shall I will move on to next module NLP as per our discussion
+[12/4/26, 3:49:02 PM] Rubhini Mam: Yes mam.. Today the day is totally occupied
+[12/4/26, 3:49:09 PM] Rubhini Mam: I'll reach you soon
+[12/4/26, 3:49:33 PM] You: K mam
+[12/4/26, 5:31:50 PM] Rubhini Mam: <voice message omitted>
+[12/4/26, 6:52:30 PM] You: Ok mam
+[12/4/26, 6:53:10 PM] Rubhini Mam: 👍
+[12/4/26, 11:57:44 PM] You: <image omitted>
+[12/5/26, 9:39:04 AM] Rubhini Mam: Good morning mam! 
+Please reply to HR with your current shipping address so they can courier your trophy to you.
+[12/5/26, 1:01:59 PM] You: ok mam
+[12/5/26, 1:02:05 PM] You: done
+[12/5/26, 1:03:53 PM] Rubhini Mam: okay mam
+[12/5/26, 1:45:13 PM] You: Mam
+[12/5/26, 1:46:25 PM] You: I couldn't listen bootcamp video properly..I have to take care of my baby.. could you please share the recording session
+[12/5/26, 1:46:35 PM] You: This is my request mam
+[12/5/26, 1:48:36 PM] Rubhini Mam: <voice message omitted>
+[12/5/26, 3:19:25 PM] You: Ok mam
+[12/5/26, 3:19:27 PM] You: Thank you
+[12/5/26, 3:20:02 PM] Rubhini Mam: Welcome💜
+[12/7/26, 12:24:49 PM] You: Mam
+[12/7/26, 12:25:53 PM] You: <voice message omitted>
+[12/7/26, 12:26:05 PM] Rubhini Mam: In a meet... Couldn't able to listen.. Will update
+[12/7/26, 12:26:19 PM] You: K mam
+[12/7/26, 1:03:38 PM] Rubhini Mam: <voice message omitted>
+[12/7/26, 1:06:49 PM] - AI from Meta receives messages to improve AI quality and generate messages for this business. Click to learn more.
+[12/7/26, 1:07:09 PM] - This business is now using a secure service from Meta to manage this chat. Click to learn more.
+[12/7/26, 1:07:12 PM] - This business is now using a secure service from Meta to manage this chat. Click to learn more.
+[12/7/26, 1:07:14 PM] You: now only started NP
+[12/7/26, 1:07:17 PM] You: NLP
+[12/7/26, 1:07:32 PM] You: Week 13
+[12/7/26, 1:10:43 PM] Rubhini Mam: Okay mam...
+[12/7/26, 1:10:47 PM] Rubhini Mam: <voice message omitted>
+[12/7/26, 1:16:11 PM] You: i am going to follow your choices mam; which one is better for me you decide and guide mam
+[12/7/26, 1:16:17 PM] You: i will follow that
+[12/7/26, 1:16:32 PM] You: ☺️
+[12/7/26, 1:17:30 PM] Rubhini Mam: <voice message omitted>
+[12/7/26, 1:18:06 PM] You: ok mam
+[12/7/26, 3:13:31 PM] Rubhini Mam: Customized Learning Path :
+
+https://script.google.com/macros/s/AKfycbyJ1xXqiekvHxGcJ3cm1-MQcuPq6UTbYGMgHMF_ISa27TmJtY3PX_D7cdmCtUHCxI7K/exec?t=5e00a2b18f57465db68b30b631a2b2948188917c93c04f0c9b53a31909b8fdac
+[12/7/26, 3:52:06 PM] You: thank you mam
+[12/7/26, 3:52:56 PM] Rubhini Mam: Welcome👏🏼
+[12/8/26, 12:09:18 PM] You: <image omitted>
+[12/8/26, 12:12:26 PM] You: 🚀 *Classification in Machine Learning | Understanding How Models Predict Categories!*
+
+In this post, I explored how Classification works, its key concepts, different types, and how it is used in both Supervised and Semi-supervised Learning.
+
+📩 From email spam detection to disease prediction, classification helps machines identify categories based on learned patterns.
+
+As I continue learning Machine Learning, I'm exploring how these concepts are applied in real-world scenarios.
+
+💬 Have you explored Classification in Machine Learning?
+
+#MachineLearning #Classification #SupervisedLearning #SemiSupervisedLearning #ArtificialIntelligence #Python #DataScience #ScikitLearn #LearningJourney
+[12/8/26, 12:13:57 PM] Rubhini Mam: <voice message omitted>
+[12/8/26, 12:24:09 PM] You: 🚀 *Understanding Classification in Machine Learning!*
+
+While learning Machine Learning, I explored how classification algorithms are used to solve real-world problems by identifying patterns in data.
+
+Some interesting areas I explored include:
+
+🔹 How classification differs from regression.
+🔹 How models learn from labelled examples.
+🔹 How different classification approaches handle prediction tasks.
+🔹 Where classification is useful in real-world applications.
+
+I’m continuing to strengthen my Machine Learning fundamentals, one concept at a time. 📚
+
+Every new concept brings me one step closer to my AI career goal! 💡
+
+#MachineLearning #ArtificialIntelligence #AI #DataScience #MLAlgorithms #Python #LearningJourney  #Classification #SupervisedLearning #SemiSupervisedLearning
+[12/8/26, 12:24:43 PM] You: <image omitted>
+[12/8/26, 12:24:54 PM] You: kindly check it mam
+[12/8/26, 12:26:07 PM] Rubhini Mam: Good👏
+[12/8/26, 12:26:15 PM] Rubhini Mam: Kindly post and share the link mam
+[12/8/26, 12:26:48 PM] Rubhini Mam: <voice message omitted>
+[12/8/26, 12:27:12 PM] You: k mam
+[12/8/26, 1:01:45 PM] You: https://www.linkedin.com/feed/update/urn:li:activity:7535969211400069120/
+[12/8/26, 1:03:44 PM] Rubhini Mam: Done👏
+[12/8/26, 1:06:53 PM] You: https://www.linkedin.com/feed/update/urn:li:groupPost:14291017-7535970474061623296/
+[12/8/26, 1:07:22 PM] Rubhini Mam: Okay mam. Noted
+[12/8/26, 7:01:31 PM] You: send me the sample video
+[12/8/26, 7:01:32 PM] You: mam
+[12/8/26, 7:02:36 PM] Rubhini Mam: Yes mam
+[12/8/26, 7:05:14 PM] You: <image omitted> there is no explanation in word cloud mam
+[12/8/26, 7:06:06 PM] Rubhini Mam: Guidelines for Successful LinkedIn Project Showcase
+
+Self-branding plays an important role in building your professional identity and showcasing your skills to the industry. 
+
+We appreciate your willingness to share your project work through LinkedIn posts. Taking the initiative to present your work is an important step towards building your professional presence.
+
+Follow these guidelines to create an effective and professional project showcase.
+
+1. Project Title
+
+Provide a clear, proper, and professional title that reflects your project. The project title must include the keyword AI.
+
+2. Attention-Grabbing Hook
+
+Start with a relevant image, short video, or an interesting question related to your project. Explain the project concept in a simple and understandable way.
+
+3. Clear Output Explanation
+
+Demonstrate the actual project output clearly. Explain how the project works and what problem it solves.
+
+4. Call to Action
+
+End your presentation with a strong closing statement that highlights the value of your project or encourages the audience to take action.
+
+5. Video Duration
+
+Keep your project demonstration concise and engaging, preferably within 2 minutes.
+
+6. Professional Presentation
+
+- Ensure your face is clearly visible.
+- Maintain proper lighting.
+- Avoid background noise.
+- Deliver your presentation clearly and professionally.
+
+Sample LinkedIn Project Presentation:
+
+https://www.linkedin.com/posts/muhammed-shabeeb-7b1086397_agtech-machinelearning-datascience-activity-7491680633350410240-IH-w?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEySxBcB7JFOGteFvujd3C8qvJi4jKxp_I4
+[12/8/26, 7:07:48 PM] Rubhini Mam: This message was deleted
+[12/8/26, 7:08:49 PM] Rubhini Mam: This message was deleted
+[12/8/26, 7:09:46 PM] Rubhini Mam: https://lnkd.in/p/dw6iMdFX
+[12/8/26, 7:11:32 PM] Rubhini Mam: https://www.linkedin.com/posts/muthuraman261_machinelearning-artificialintelligence-datascience-activity-7493925953903935488-h6V7?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFYtZfIBcGpr14XjI5Q6pROx2v8arJz-gkY
+[12/8/26, 7:13:01 PM] Rubhini Mam: <voice message omitted>
+[12/8/26, 7:23:07 PM] You: ok mam
+[12/8/26, 7:24:01 PM] You: please check this mam
+[12/8/26, 7:26:59 PM] Rubhini Mam: <voice message omitted>
+[12/8/26, 7:27:15 PM] Rubhini Mam: <voice message omitted>
+[12/8/26, 7:56:29 PM] You: K mam
+[12/9/26, 7:36:28 AM] Rubhini Mam: Hi Prema 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-09-2026
+🏁 Mentorship End Date: 16-09-2029
+
+✅ Total Days Completed: 84 Days
+⏳ Remaining Days: 1012 Days
+📆 Remaining Duration Left: 33 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
